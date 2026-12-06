@@ -1,0 +1,36 @@
+{
+ "retcode": 0,
+ "gateway": {
+  "ip": "{host}",
+  "port": 21019
+ },
+ "gameserver": {
+  "ip": "{host}",
+  "port": "{game_port}"
+ },
+ "is_data_ready": true,
+ "account_url": "http://{host}:{http_port}/account",
+ "account_url_backup": "http://{host}:{http_port}/account",
+ "asset_boundle_url": "http://{host}:{http_port}/asset_bundle/overseas01/1.1",
+ "server_cur_time": 0,
+ "server_cur_timezone": 8,
+ "ext": {
+  "is_xxxx": 0,
+  "forbid_new_user": false,
+  "forbid_recharge": true,
+  "recharge_max_limit": 0,
+  "data_use_asset_boundle": true,
+  "res_use_asset_boundle": true,
+  "show_version_text": true,
+  "oaserver_url": "http://{host}:{http_port}/account",
+  "ex_res_server_url": "http://{host}:{http_port}/assets/",
+  "ex_res_filename": "",
+  "ex_res_video_path": "",
+  "ex_res_buff_size": 0,
+  "ex_res_version_code": "",
+  "forbid_risk_data": 1,
+  "forbid_report_net_err": 1,
+  "update_streaming_asb": 0,
+  "streaming_asb_check_crc": 0
+ }
+}

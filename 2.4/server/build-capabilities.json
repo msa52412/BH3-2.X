@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "evidence_kind": "packaged-artifacts",
+  "source_mode": "original-inputs",
+  "human_gameplay_verified": false,
+  "native_sha256": "77dab30c3fd6ecbefe8fa42799937e8e122127298ec0f1decde83208086b0494",
+  "resource_manifest_sha256": "69f6edee6b5d95ae9eb6c97dd8bb898fcd9acde64f5b18fb24fe3c2cffe2c1f8",
+  "native_capabilities": [
+    "lock_acceleration_v1",
+    "shield_cap_v1",
+    "weekly_voice_v1"
+  ],
+  "records": {
+    "chapter1": "fc313368b8b22a284f45d5993435c7e03f77249d38065d7158216e9f3a1864ab",
+    "story": "e23e89c781058256be2e11496a54ef1b7bcd5013dc00ed95530b2ad919e13db9",
+    "equipment": "a5e28ecf842208d4bd5e67734f42ce88b19c0420b0abdccc67576e27f4a0e60b",
+    "extra_story": "5a5f5e5a83865c56254fd60e8633e1ec863b01dfad1f48087e5a962998892f92"
+  }
+}

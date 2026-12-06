@@ -1,0 +1,156 @@
+[
+ {
+  "asset": "BakedConfigEntityAttackEffect",
+  "cls": "PackedIndexConfigContainer",
+  "file": "bakedconfigentityattackeffect_8518cf72.unity3d",
+  "size": 1049,
+  "crc32": "561F6C09"
+ },
+ {
+  "asset": "BakedConfigEntityAttackProperty",
+  "cls": "PackedIndexConfigContainer",
+  "file": "bakedconfigentityattackproperty_8a11ba1a.unity3d",
+  "size": 1057,
+  "crc32": "B52FB4BF"
+ },
+ {
+  "asset": "BakedConfigEntityCameraShake",
+  "cls": "PackedIndexConfigContainer",
+  "file": "bakedconfigentitycamerashake_bf24fb68.unity3d",
+  "size": 1041,
+  "crc32": "84759AD9"
+ },
+ {
+  "asset": "BakedGrenadesMixinArgument",
+  "cls": "PackedIndexConfigContainer",
+  "file": "bakedgrenadesmixinargument_db6b3114.unity3d",
+  "size": 1025,
+  "crc32": "51D0B1AB"
+ },
+ {
+  "asset": "BakedHitExplodeTracingBulletMixinArgument",
+  "cls": "PackedIndexConfigContainer",
+  "file": "bakedhitexplodetracingbulletmixinargument_367d46c9.unity3d",
+  "size": 1129,
+  "crc32": "DFE6F881"
+ },
+ {
+  "asset": "BakedMiscDataCombined",
+  "cls": "PackedConfigContainer",
+  "file": "bakedmiscdatacombined_05c3b5a4.unity3d",
+  "size": 985,
+  "crc32": "9D184AB3"
+ },
+ {
+  "asset": "BakedGrandKeyBuffData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedgrandkeybuffdata_6be591ee.unity3d",
+  "size": 985,
+  "crc32": "82807B53"
+ },
+ {
+  "asset": "BakedLevelStasticsData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedlevelstasticsdata_ebf633f5.unity3d",
+  "size": 993,
+  "crc32": "A033BEC2"
+ },
+ {
+  "asset": "BakedMonsterData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedmonsterdata_6aed5396.unity3d",
+  "size": 953,
+  "crc32": "D2A13AF0"
+ },
+ {
+  "asset": "BakedMPEquipSkillData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedmpequipskilldata_fb382354.unity3d",
+  "size": 985,
+  "crc32": "3E0E1729"
+ },
+ {
+  "asset": "BakedNewbieBattleBuffData",
+  "cls": "PackedConfigContainer",
+  "file": "bakednewbiebattlebuffdata_f9865237.unity3d",
+  "size": 1017,
+  "crc32": "B5D57A99"
+ },
+ {
+  "asset": "BakedAbilityData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedabilitydata_3482b84f.unity3d",
+  "size": 953,
+  "crc32": "554862E8"
+ },
+ {
+  "asset": "BakedAvatarData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedavatardata_b6a0ad95.unity3d",
+  "size": 937,
+  "crc32": "EC551EDC"
+ },
+ {
+  "asset": "BakedCardSkillData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedcardskilldata_16b5de47.unity3d",
+  "size": 969,
+  "crc32": "E0C50995"
+ },
+ {
+  "asset": "BakedEquipSkillData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedequipskilldata_f57a45ed.unity3d",
+  "size": 969,
+  "crc32": "0666E91F"
+ },
+ {
+  "asset": "BakedGalTouchData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedgaltouchdata_7bd64525.unity3d",
+  "size": 961,
+  "crc32": "F184235B"
+ },
+ {
+  "asset": "BakedLineLinkDescData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedlinelinkdescdata_89b66ec5.unity3d",
+  "size": 985,
+  "crc32": "C9E29762"
+ },
+ {
+  "asset": "BakedPropData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedpropdata_32a92f37.unity3d",
+  "size": 929,
+  "crc32": "474890C7"
+ },
+ {
+  "asset": "BakedSharedAnimEventData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedsharedanimeventdata_8c162ca2.unity3d",
+  "size": 1009,
+  "crc32": "65DBA380"
+ },
+ {
+  "asset": "BakedSpecialBuffData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedspecialbuffdata_e95eeebb.unity3d",
+  "size": 985,
+  "crc32": "C0C10206"
+ },
+ {
+  "asset": "BakedTeamBuffData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedteambuffdata_d7dc135d.unity3d",
+  "size": 961,
+  "crc32": "3595E538"
+ },
+ {
+  "asset": "BakedWeaponData",
+  "cls": "PackedConfigContainer",
+  "file": "bakedweapondata_ed5448a1.unity3d",
+  "size": 38785,
+  "crc32": "67A118ED"
+ }
+]

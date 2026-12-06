@@ -1,0 +1,5800 @@
+{
+ "DefaultAvatar3DModel": {
+  "Pos": [
+   0.81,
+   -0.5,
+   4.9
+  ],
+  "Euler": [
+   0,
+   350,
+   0
+  ]
+ },
+ "PageAvatarShowInfo": [
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0,
+         1.46,
+         6.33
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0,
+         1.46,
+         6.33
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      },
+      "ChatDialog": {
+       "LookAt": {
+        "Pos": [
+         0,
+         1.6,
+         4.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         385,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.74,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kiana": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.74,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kiana_C2_PT": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.74,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kiana_C3_QN": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.74,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Mei_C1_DH": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.74,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Mei_C2_CK": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.6700428,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Mei_C3_WS": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7400013,
+         -0.6,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Mei_C4_LD": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.6698198,
+         -0.55,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Bronya": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.73,
+         -0.47,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Theresa": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.73,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kallen": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.9,
+         1.57,
+         5.44
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.74,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    }
+   },
+   "ShowLockViewIfLock": true
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kiana": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.29,
+         0.81,
+         3.82
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         288.8,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         171,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kallen": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.29,
+         0.81,
+         3.82
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         288.8,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         171,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Bronya": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         -0.87,
+         2.01,
+         6.8
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         48.1,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.35,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         178,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Mei": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.4,
+         1.15,
+         3.87
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         232,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         174,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "StigmataTab_202": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         154,
+         0
+        ]
+       }
+      },
+      "StigmataTab_203": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         154,
+         0
+        ]
+       }
+      },
+      "WeaponTab_202": {
+       "LookAt": {
+        "Pos": [
+         0.3,
+         0.7,
+         4.4
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         267.3,
+         0
+        ]
+       }
+      },
+      "WeaponTab_203": {
+       "LookAt": {
+        "Pos": [
+         0.3,
+         0.7,
+         4.4
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         267.3,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Sakura": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.25,
+         1.3,
+         3.87
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         80,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.49,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         174,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Himeko": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.02,
+         1.4,
+         6.04
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         180,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.49,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         171,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Theresa": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.14,
+         1.58,
+         4.55
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         0.14,
+         1.58,
+         4.55
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         -0.34,
+         1.3,
+         7.99
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         175.8,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.08,
+         1.29,
+         4.43
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         161,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         0.14,
+         1.58,
+         4.55
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Fuka": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.38,
+         1.04,
+         3.82
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         288.8,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.42,
+         3.64
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         171,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0,
+         1.46,
+         6.33
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         -1.3,
+         -1.7,
+         3
+        ],
+        "Euler": [
+         0,
+         150,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0,
+         1.46,
+         6.33
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         1.3,
+         -1.7,
+         3
+        ],
+        "Euler": [
+         0,
+         225,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0,
+         1.46,
+         6.33
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0,
+         -1.7,
+         3
+        ],
+        "Euler": [
+         0,
+         255,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0,
+         1.46,
+         6.33
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         -1.66,
+         -13.64,
+         4.2
+        ],
+        "Euler": [
+         0,
+         168,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0,
+         0,
+         0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0,
+         0,
+         0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Bronya": {
+     "AvatarShowInfos": {
+      "Default": {
+       "Avatar": {
+        "Pos": [
+         0,
+         0.25,
+         0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Theresa": {
+     "AvatarShowInfos": {
+      "Default": {
+       "Avatar": {
+        "Pos": [
+         0,
+         0.15,
+         0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kiana": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kallen": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Bronya": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7,
+         -0.26,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Mei": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Sakura": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Himeko": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Theresa": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.14,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.9,
+         -0.31,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Fuka": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.7,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         350,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "AvatarTabTransformInfos": {
+    "Default": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kiana": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.29,
+         0.81,
+         3.82
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         288.8,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         171,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Kallen": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.29,
+         0.81,
+         3.82
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         288.8,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         171,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Bronya": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         -0.87,
+         2.01,
+         6.8
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         48.1,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.35,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         178,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Mei": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.4,
+         1.15,
+         3.87
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         232,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         174,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "StigmataTab_202": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         154,
+         0
+        ]
+       }
+      },
+      "StigmataTab_203": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.58,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         154,
+         0
+        ]
+       }
+      },
+      "WeaponTab_202": {
+       "LookAt": {
+        "Pos": [
+         0.3,
+         0.7,
+         4.4
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         267.3,
+         0
+        ]
+       }
+      },
+      "WeaponTab_203": {
+       "LookAt": {
+        "Pos": [
+         0.3,
+         0.7,
+         4.4
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         267.3,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Sakura": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.25,
+         1.3,
+         3.87
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         80,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.49,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         174,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Himeko": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.02,
+         1.4,
+         6.04
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         180,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.49,
+         4.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         171,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.5,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Theresa": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         0.14,
+         1.58,
+         4.55
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         0.14,
+         1.58,
+         4.55
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         -0.34,
+         1.3,
+         7.99
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         175.8,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.08,
+         1.29,
+         4.43
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         161,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         0.14,
+         1.58,
+         4.55
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.75,
+         -0.34,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    },
+    "Fuka": {
+     "AvatarShowInfos": {
+      "Default": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "LvUpTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      },
+      "WeaponTab": {
+       "LookAt": {
+        "Pos": [
+         0.38,
+         1.04,
+         3.82
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         288.8,
+         0
+        ]
+       }
+      },
+      "StigmataTab": {
+       "LookAt": {
+        "Pos": [
+         0.2,
+         1.42,
+         3.64
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         171,
+         0
+        ]
+       }
+      },
+      "SkillTab": {
+       "LookAt": {
+        "Pos": [
+         -0.04,
+         1.58,
+         5.0
+        ],
+        "Euler": [
+         0,
+         0,
+         0
+        ]
+       },
+       "Avatar": {
+        "Pos": [
+         0.81,
+         -0.45,
+         4.9
+        ],
+        "Euler": [
+         0,
+         330,
+         0
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ ],
+ "PlotAvatarCameraPosInfo": {
+  "AvatarPlotCameraPosInfos": {
+   "Default": {
+    "LookAt": {
+     "Pos": [
+      0.5,
+      3.25,
+      2.4
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Kiana_C2_PT": {
+    "LookAt": {
+     "Pos": [
+      -0.05,
+      2.231,
+      1.422
+     ],
+     "Euler": [
+      357.3464,
+      180,
+      0
+     ]
+    }
+   },
+   "Kiana_C1_FX": {
+    "LookAt": {
+     "Pos": [
+      -0.05,
+      2.231,
+      1.422
+     ],
+     "Euler": [
+      357.3464,
+      180,
+      0
+     ]
+    }
+   },
+   "Kiana_C4_YN": {
+    "LookAt": {
+     "Pos": [
+      -0.05,
+      2.231,
+      1.422
+     ],
+     "Euler": [
+      357.3464,
+      180,
+      0
+     ]
+    }
+   },
+   "Kiana_C3_QN": {
+    "LookAt": {
+     "Pos": [
+      -0.05,
+      2.231,
+      1.422
+     ],
+     "Euler": [
+      357.3464,
+      180,
+      0
+     ]
+    }
+   },
+   "Kallen_C1_KT": {
+    "LookAt": {
+     "Pos": [
+      -0.022,
+      2.391,
+      1.52
+     ],
+     "Euler": [
+      2.761,
+      180,
+      0
+     ]
+    }
+   },
+   "Kallen_C2_MC": {
+    "LookAt": {
+     "Pos": [
+      -0.022,
+      2.391,
+      1.52
+     ],
+     "Euler": [
+      2.761,
+      180,
+      0
+     ]
+    }
+   },
+   "Mei_C2_CK": {
+    "LookAt": {
+     "Pos": [
+      0.03,
+      2.289,
+      1.4266
+     ],
+     "Euler": [
+      357.9789,
+      180,
+      0
+     ]
+    }
+   },
+   "Mei_C3_WS": {
+    "LookAt": {
+     "Pos": [
+      -0.05,
+      2.42,
+      1.26
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Mei_C1_DH": {
+    "LookAt": {
+     "Pos": [
+      -0.06,
+      2.3,
+      1.37
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Mei_C4_LD": {
+    "LookAt": {
+     "Pos": [
+      0.03,
+      2.289,
+      1.4266
+     ],
+     "Euler": [
+      357.9789,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C1_ZP": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C2_BQ": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C3_JJ": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C4_BX": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C5_XT": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C6_HH": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Himeko_C1_VV": {
+    "LookAt": {
+     "Pos": [
+      -0.193,
+      2.276,
+      1.445
+     ],
+     "Euler": [
+      355.3644,
+      173.7216,
+      0
+     ]
+    }
+   },
+   "Himeko_C2_NX": {
+    "LookAt": {
+     "Pos": [
+      -0.193,
+      2.276,
+      1.445
+     ],
+     "Euler": [
+      355.3644,
+      173.7216,
+      0
+     ]
+    }
+   },
+   "Himeko_C3_KZ": {
+    "LookAt": {
+     "Pos": [
+      -0.193,
+      2.276,
+      1.445
+     ],
+     "Euler": [
+      355.3644,
+      173.7216,
+      0
+     ]
+    }
+   },
+   "Himeko_C4_BZ": {
+    "LookAt": {
+     "Pos": [
+      -0.193,
+      2.276,
+      1.445
+     ],
+     "Euler": [
+      355.3644,
+      173.7216,
+      0
+     ]
+    }
+   },
+   "Theresa_C1_YD": {
+    "LookAt": {
+     "Pos": [
+      -0.04,
+      1.93,
+      1.4
+     ],
+     "Euler": [
+      357,
+      180,
+      1.2
+     ]
+    }
+   },
+   "Theresa_C2_TP": {
+    "LookAt": {
+     "Pos": [
+      -0.04,
+      1.93,
+      1.4
+     ],
+     "Euler": [
+      357,
+      180,
+      1.2
+     ]
+    }
+   },
+   "Theresa_C3_FY": {
+    "LookAt": {
+     "Pos": [
+      -0.04,
+      1.93,
+      1.4
+     ],
+     "Euler": [
+      357,
+      180,
+      1.2
+     ]
+    }
+   },
+   "Theresa_C4_JX": {
+    "LookAt": {
+     "Pos": [
+      -0.04,
+      1.93,
+      1.4
+     ],
+     "Euler": [
+      357,
+      180,
+      1.2
+     ]
+    }
+   },
+   "Theresa_C5_GM": {
+    "LookAt": {
+     "Pos": [
+      -0.04,
+      1.93,
+      1.4
+     ],
+     "Euler": [
+      357,
+      180,
+      1.2
+     ]
+    }
+   },
+   "Fuka_C2_NL": {
+    "LookAt": {
+     "Pos": [
+      -0.04,
+      1.93,
+      1.4
+     ],
+     "Euler": [
+      357,
+      180,
+      1.2
+     ]
+    }
+   },
+   "Theresa": {
+    "LookAt": {
+     "Pos": [
+      0,
+      2.09,
+      1.35
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Theresa_A310": {
+    "LookAt": {
+     "Pos": [
+      0,
+      2.09,
+      1.35
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Wendy": {
+    "LookAt": {
+     "Pos": [
+      -0.07,
+      2.6,
+      1.28
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Fuka": {
+    "LookAt": {
+     "Pos": [
+      -0.01,
+      2.16,
+      1.445
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Kallen": {
+    "LookAt": {
+     "Pos": [
+      0.5,
+      1.081,
+      1.427
+     ],
+     "Euler": [
+      354.6361,
+      180,
+      0
+     ]
+    }
+   },
+   "Sakura_C1_YS": {
+    "LookAt": {
+     "Pos": [
+      0.53,
+      0.67,
+      1.306
+     ],
+     "Euler": [
+      355.9482,
+      182.0109,
+      359.6752
+     ]
+    }
+   },
+   "Sakura_C2_ZF": {
+    "LookAt": {
+     "Pos": [
+      0.53,
+      0.67,
+      1.306
+     ],
+     "Euler": [
+      355.9482,
+      182.0109,
+      359.6752
+     ]
+    }
+   },
+   "Sakura_C3_GW": {
+    "LookAt": {
+     "Pos": [
+      0.53,
+      0.67,
+      1.306
+     ],
+     "Euler": [
+      355.9482,
+      182.0109,
+      359.6752
+     ]
+    }
+   },
+   "HeiXuanyuan": {
+    "LookAt": {
+     "Pos": [
+      0.49,
+      2.99,
+      2.52
+     ],
+     "Euler": [
+      354,
+      180.003,
+      0
+     ]
+    }
+   },
+   "Kiana_C2_Bikini": {
+    "LookAt": {
+     "Pos": [
+      -0.05,
+      2.231,
+      1.422
+     ],
+     "Euler": [
+      357.3464,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C2_Bikini": {
+    "LookAt": {
+     "Pos": [
+      0,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Fuka_C4": {
+    "LookAt": {
+     "Pos": [
+      0,
+      2.3,
+      1.56
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Fuka_C2": {
+    "LookAt": {
+     "Pos": [
+      0,
+      2.15,
+      1.5
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_Girl": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Fuka_C3_ST_Fake": {
+    "LookAt": {
+     "Pos": [
+      -0.018,
+      2.21,
+      1.249
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C3_JJ_Fake": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Bronya_C2_BQ_Fake": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "DA_Bronya": {
+    "LookAt": {
+     "Pos": [
+      -0.02,
+      2.19,
+      1.42
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Home": {
+    "LookAt": {
+     "Pos": [
+      -0.038,
+      0.455,
+      1.961
+     ],
+     "Euler": [
+      346.3,
+      177.4681,
+      0.6000187
+     ]
+    }
+   },
+   "Hola": {
+    "LookAt": {
+     "Pos": [
+      -0.038,
+      0.455,
+      1.961
+     ],
+     "Euler": [
+      346.3,
+      177.4681,
+      0.6000187
+     ]
+    }
+   },
+   "Homei": {
+    "LookAt": {
+     "Pos": [
+      -0.038,
+      0.455,
+      1.961
+     ],
+     "Euler": [
+      346.3,
+      177.4681,
+      0.6000187
+     ]
+    }
+   },
+   "Hikyoumaru": {
+    "LookAt": {
+     "Pos": [
+      0,
+      1.47,
+      0.87
+     ],
+     "Euler": [
+      4,
+      180,
+      358.0622
+     ]
+    }
+   },
+   "Cecilia": {
+    "LookAt": {
+     "Pos": [
+      -0.006,
+      1.37,
+      0.83
+     ],
+     "Euler": [
+      -5.2,
+      178.032,
+      -2.627
+     ]
+    }
+   },
+   "Robot": {
+    "LookAt": {
+     "Pos": [
+      0.007,
+      1.605,
+      0.821
+     ],
+     "Euler": [
+      4,
+      180,
+      358.0622
+     ]
+    }
+   },
+   "Cangxuan": {
+    "LookAt": {
+     "Pos": [
+      0.007,
+      2.17,
+      1.55
+     ],
+     "Euler": [
+      -2.36,
+      180,
+      -1.938
+     ]
+    }
+   },
+   "Danzhu": {
+    "LookAt": {
+     "Pos": [
+      -0.06,
+      1.87,
+      1.08
+     ],
+     "Euler": [
+      -4.95,
+      180,
+      -1.938
+     ]
+    }
+   },
+   "Tesla": {
+    "LookAt": {
+     "Pos": [
+      -0.06,
+      2.25,
+      1.59
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "Rita": {
+    "LookAt": {
+     "Pos": [
+      0,
+      2.33,
+      1.67
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   },
+   "BigWei": {
+    "LookAt": {
+     "Pos": [
+      0,
+      1.26,
+      1.08
+     ],
+     "Euler": [
+      0,
+      180,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "PrefabPath": {
+  "WeaponBaseTypeIcon": [
+   "",
+   "SpriteOutput/WeaponTypeIcons/DoublePistolType",
+   "SpriteOutput/WeaponTypeIcons/SwordType",
+   "SpriteOutput/WeaponTypeIcons/MissileType",
+   "SpriteOutput/WeaponTypeIcons/ClaymoreType",
+   "SpriteOutput/WeaponTypeIcons/CrossType",
+   "SpriteOutput/WeaponTypeIcons/FistType",
+   "SpriteOutput/WeaponTypeIcons/ScytheType"
+  ],
+  "StigmataBaseTypeIcon": [
+   "",
+   "SpriteOutput/StigmataTypeIcons/AttackType",
+   "SpriteOutput/StigmataTypeIcons/AttackType",
+   "SpriteOutput/StigmataTypeIcons/AttackType"
+  ],
+  "AvatarAttrIcon": [
+   "",
+   "SpriteOutput/AvatarAttrIcons/AvatarShengWu",
+   "SpriteOutput/AvatarAttrIcons/AvatarYiNeng",
+   "SpriteOutput/AvatarAttrIcons/AvatarJiXie",
+   "SpriteOutput/AvatarAttrIcons/AvatarNone"
+  ],
+  "AvatarChibiBGSpriteList": [
+   "",
+   "SpriteOutput/AvatarChibiIcons/AttrChibiShengwu",
+   "SpriteOutput/AvatarChibiIcons/AttrChibiYineng",
+   "SpriteOutput/AvatarChibiIcons/AttrChibiJixie"
+  ],
+  "AvatarChibiItemPrefabPath": "UI/Menus/Widget/Dormitory/AvatarChibiItem",
+  "MPPanelPrefabPath": "UI/Menus/Widget/WorldMap/MPPanel",
+  "MPVotePanelPrefabPath": "UI/Menus/Widget/MP/MPVoteBtnsPanel"
+ },
+ "LevelChallengeDifficultyColorList": [
+  "",
+  "#147CA87D",
+  "#7C5EF27D"
+ ],
+ "LevelChallengeDifficultyColorListLevelEndPage": [
+  "",
+  "#1B385EA8",
+  "#463698AA"
+ ],
+ "ItemRarityColorList": [
+  "",
+  "#1ABC9CFF",
+  "#3498DBFF",
+  "#3498DBFF",
+  "#9B59B6FF",
+  "#9B59B6FF",
+  "#9B59B6FF"
+ ],
+ "FurnitureRarityColorList": [
+  "",
+  "#313168FF",
+  "#229222FF",
+  "#004BFFFF",
+  "#AF20FFFF",
+  "#AF20FFFF"
+ ],
+ "EquipFragMaterialPathList": [
+  "",
+  "Material/FragmentGreen",
+  "Material/FragmentBlue",
+  "Material/FragmentBlue",
+  "Material/FragmentPurple",
+  "Material/FragmentPurple",
+  "Material/FragmentPurple"
+ ],
+ "DressRarityColorList": [
+  "#646480FF",
+  "#229222FF",
+  "#005FD7FF",
+  "#005FD7FF",
+  "#9B00C8FF",
+  "#9B00C8FF",
+  "#9B00C8FF"
+ ],
+ "DropItemBracketColorList": [
+  "#FFFFFFFF",
+  "#72D76EFF",
+  "#00D7FFFF",
+  "#00D7FFFF",
+  "#FF7DFFFF",
+  "#FF7DFFFF",
+  "#FF7DFFFF"
+ ],
+ "AvatarAttributeColorList": [
+  "",
+  "#FF990080",
+  "#9B59B680",
+  "#00C3FF80"
+ ],
+ "AvatarAttributeFontColorList": [
+  "",
+  "#FFAF2CFF",
+  "#FF66CCFF",
+  "#2CE3FFFF"
+ ],
+ "AvatarAttributeBGSpriteList": [
+  "SpriteOutput/AvatarTachie/BgType4",
+  "SpriteOutput/AvatarTachie/BgType1",
+  "SpriteOutput/AvatarTachie/BgType2",
+  "SpriteOutput/AvatarTachie/BgType3"
+ ],
+ "GrandKeySkillColorList": [
+  "#E480FFFF",
+  "#FFAE00FF"
+ ],
+ "GrandKeyDiaplayScreenColorList": [
+  "#324B68FF",
+  "#00C3FFFF"
+ ],
+ "Color": {
+  "Blue": "#00C3FFFF",
+  "Orange": "#FFB400FF",
+  "Black": "#313131FF",
+  "Yellow": "#FEDF4CFF",
+  "Green": "#BEFF41FF",
+  "TextGrey": "#A0A0A0FF",
+  "TabGreen": "#88C700FF",
+  "TextOrange": "#FFC300FF",
+  "TotalBlack": "#000000FF",
+  "TotalWhite": "#FFFFFFFF",
+  "WarningRed": "#FF5E41FF",
+  "DarkBlue": "#1A385EFF",
+  "Purple": "#FC4399FF",
+  "SkillBtnFrameOutlineBlue": "#00C3FF78",
+  "SkillBtnFrameOutlineGreen": "#BEFF4178",
+  "SkillBtnGreen": "#73A801FF",
+  "SkillBtnBlue": "#188BB6FF",
+  "SkillBtnGrey": "#959595FF",
+  "ChapterDifficultyNormal": "#7ECC42FF",
+  "ChapterDifficultyHard": "#E6A725FF",
+  "ChapterDifficultyHell": "#FF6A36FF",
+  "ChapterDifficultyHonkai": "#CC62FFFF",
+  "BronyaExStoryMode": "#97D445FF",
+  "BronyaExChallengeMode": "#FF5033FF",
+  "BronyaExDifficultyNormal": "#FF5033FF",
+  "BronyaExDifficultyHell": "#FF5033FF",
+  "MailUnreadGrey": "#535353FF",
+  "AudioSettingPieceYellow": "#F9DF4FFF",
+  "GraphicsSettingDisableText": "#62869AFF",
+  "GraphicsSettingDisableRadioboxCheck": "#C0D1D6FF",
+  "NotificationSettingDisableText": "#62869AFF",
+  "ActDescGray": "#00C3FFFF",
+  "ActImageUnSelect": "#FFFFFF80",
+  "SignInGotGrey": "#909295FF",
+  "EndlessEnergyRunout": "#646464FF",
+  "PunishWhiteTopColor": "#FFFFFFFF",
+  "PunishWhiteBottomColor": "#FFFFFFFF",
+  "PunishWhiteOutlineColor": "#31313166",
+  "PunishYellowTopColor": "#FFEB37FF",
+  "PunishYellowBottomColor": "#FFD700FF",
+  "PunishYellowOutlineColor": "#50280080",
+  "PunishRedTopColor": "#FFA537FF",
+  "PunishRedBottomColor": "#FF7D00FF",
+  "PunishRedOutlineColor": "#64000080",
+  "PrepareLevelPunishTipYellowBgColor": "#6B4D25F4",
+  "PrepareLevelPunishTipYellowTxtColor": "#FFCC40FF",
+  "PrepareLevelPunishTipRedBgColor": "#673A3AF4",
+  "PrepareLevelPunishTipRedTxtColor": "#FF5E41FF",
+  "EndlessPreStageColor": "#5E728EFF",
+  "EndlessCurrentStageColor": "#00D7FFFF",
+  "EndlessPostStageColor": "#FFFFFFC3",
+  "DropItemImageGrey": "#909295FF",
+  "DropItemIconGrey": "#7E838DFF",
+  "DropItemIconFullGrey": "#3F485FFF",
+  "DropItemUnidentifyBlack": "#323232FF",
+  "DropItemImageDefaultColor": "#FFFFFFFF",
+  "DropItemIconDefaultColor": "#FFFFFFFF",
+  "DropItemUnidentifyDefaultColor": "#FF5E41FF",
+  "ShopGoodsGreyTop": "#C0D1D6FF",
+  "ShopGoodsGreyBG": "#62869AFF",
+  "ShopGoodsGreyPrice": "#A2B1B5FF",
+  "ShopGoodsGreyNum": "#8E8E8EFF",
+  "ShopGoodsGreyX": "#147CA8FF",
+  "ShopGoodsGreyLevel": "#8d8562FF",
+  "ShopGoodsGreyDiscountLine": "#9E5C72FF",
+  "ShopGoodsGreyDiscountNum": "#8E8E8EFF",
+  "ShopGoodsGreyIcon": "#7E838DFF",
+  "ShopGoodsDefaultUnselectedTop": "#FFFFFFFF",
+  "ShopGoodsDefaultSelectedTop": "#FFFFFFFF",
+  "ShopGoodsDefaultBG": "#9B59B6FF",
+  "ShopGoodsDefaultUnselectedBottom": "#00C3FFFF",
+  "ShopGoodsDefaultUnselectedPrice": "#FFFFFFFF",
+  "ShopGoodsDefaultSelectedPrice": "#313131FF",
+  "ShopGoodsDefaultUnselectedPriceX": "#FFFFFFFF",
+  "ShopGoodsDefaultSelectedPriceX": "#313131FF",
+  "ShopGoodsDefaultNum": "#FFFFFFFF",
+  "ShopGoodsDefaultNumX": "#00C3FFFF",
+  "ShopGoodsDefaultLevel": "#FEDF4CFF",
+  "ShopGoodsDefaultDiscountLine": "#FF6598FF",
+  "ShopGoodsDefaultDiscountNum": "#D2D2D2FF",
+  "ShopGoodsDefaultIcon": "#FFFFFFFF",
+  "RarityStarGrey": "#FFFFFF80",
+  "PowerUpSuccess1": "#18760080",
+  "PowerUpSuccess2": "#0064FFFF",
+  "PowerUpSuccess3": "#FF00F8FF",
+  "PlotSpeakerOnBgColor": "#FFD700FF",
+  "PlotSpeakerOffBgColor": "#949494DA",
+  "PlotSpeakerFadeScreenColor": "#C2C4DBFF",
+  "ResourceBlue": "#3498DBFF",
+  "ResourcePurple": "#9B59B6FF",
+  "HintTitleDefaultBgColor": "#FFFFFFCC",
+  "HintTitleDealtBgColor": "#FFE14BFF",
+  "HintSpecialDesColor": "#E990FFFF",
+  "GachaRareItemTextColor": "#B15FC6",
+  "GachaDisabledItemTextColor": "#FFFFFF80",
+  "BoxGachaEmptyTextColor": "#FD4E2D80",
+  "NormalSkillBgColor": "#188BB6FF",
+  "NormalSkillOutlineColor": "#00C3FFFF",
+  "ExCommonSkillBgColor": "#6973C3FF",
+  "ExCommonSkillOutlineColor": "#BA80E2FF",
+  "RaidFrameColor": "#EC8FFFFF",
+  "RaidBadgeGrayColor": "#A8A8A8FF",
+  "SinglePlayerSimulateLevelBadgeGrayColor": "#FFFFFF60",
+  "ChatSelfNameColor": "#FF9900FF",
+  "ChatOtherNameColor": "#00C2FFFF",
+  "ChatSelfMsgColor": "#313131FF",
+  "ChatOtherMsgColor": "#313131FF",
+  "ChatHistoryMsgColor": "#999999FF",
+  "ChatSystemNameColor": "#FF5C40FF",
+  "ChatSystemMsgColor": "#FF5C40FF",
+  "LevelMatrixFatigueRunOut": "#646464FF",
+  "SuperShield": "#E7BAFFFF",
+  "NormalShield": "#FFC741FF",
+  "FireShield": "#FF2A42FF",
+  "IceShield": "#8BA4FFFF",
+  "ThunderShield": "#FFEE96FF",
+  "MixShield": "#B1F5DBFF"
+ },
+ "TextMapKey": {
+  "AvatarAttributeName": [
+   "0",
+   "31001",
+   "31002",
+   "31003"
+  ],
+  "WeaponBaseTypeName": [
+   "0",
+   "19001",
+   "19002",
+   "19003",
+   "19004",
+   "0",
+   "0",
+   "0"
+  ],
+  "StigmataBaseTypeName": [
+   "0",
+   "19101",
+   "19102",
+   "19103"
+  ],
+  "LevelTypeName": [
+   "0",
+   "40201",
+   "40202"
+  ],
+  "AvatarRankName": [
+   "0",
+   "Avatar_Rank_1",
+   "Avatar_Rank_2",
+   "Avatar_Rank_3",
+   "Avatar_Rank_4",
+   "Avatar_Rank_5"
+  ]
+ },
+ "BasicConfig": {
+  "UnlockEventMissionLevel": 15,
+  "SyncTimeCD": 1800,
+  "SyncTimeUseRtt": false
+ },
+ "ChatConfig": {
+  "CacheMentorOfflineChatMsgMaxNum": 100,
+  "CacheOfflineChatMsgMaxNum": 5,
+  "ChatRoomMinNum": 1,
+  "ChatRoomMaxNum": 10000,
+  "WorldChatInterval": 5,
+  "WorldChatLevelRequirment": 1,
+  "MaxQuenedPopMessageAmount": 15,
+  "PopMessageHoldDuration": 2,
+  "PopMessageExpireTime": 2,
+  "MessageWeight": {
+   "World": 5,
+   "WorldFriend": 10,
+   "WorldGacha": 100,
+   "Armada": 10,
+   "ArmadaMPInvitation": 50,
+   "MPInvitation": 15,
+   "System": 0,
+   "SystemArmada": 0,
+   "Friend": 30
+  },
+  "ChatRowNumPerPage": 20,
+  "SystemIconPath": "SpriteOutput/AvatarCardIcons/AiChan",
+  "SystemBgPath": "SpriteOutput/AvatarCardIcons/AiChanBg",
+  "ArmadaIconPath": "SpriteOutput/AvatarCardIcons/Armada",
+  "ArmadaBgPath": "SpriteOutput/AvatarCardIcons/ArmadaBg"
+ },
+ "NewbieConfig": {
+  "NewbiePageUnlockLevel": 6,
+  "ShowHintMaxLevel": 35,
+  "HintPanelPrefab": "UI/Menus/Widget/HintPanel",
+  "AiExpressionChangeInterval": 1,
+  "AiButtonTag": 10,
+  "AiNormalExpression": "SpriteOutput/AiEmoticon/AiNormal",
+  "TabToTagDict": {
+   "NewbieVersionTab": 7,
+   "NewbieRecurrenceTab": 8,
+   "NewbieSchoolTab": 2,
+   "NewbieCareTab": 3,
+   "NewbieCareLoginRewardTab": 301,
+   "NewbieCareLevelRewardTab": 302,
+   "NewbieGrowthTab": 4,
+   "GroupOneTab": 401,
+   "GroupTwoTab": 402,
+   "GroupThreeTab": 403,
+   "GroupFourTab": 404,
+   "NewbieInstructionsTab": 5,
+   "NewbieValkyrjaTab": 6,
+   "ActivityLoginTab": 9,
+   "NewbieWebsitesTab": 10,
+   "DailyCompensationTab": 11,
+   "DormQAvatarTab": 12
+  },
+  "TabUnlockLevelDict": {
+   "NewbieVersionTab": 6,
+   "NewbieRecurrenceTab": 15,
+   "NewbieSchoolTab": 6,
+   "NewbieCareTab": 6,
+   "NewbieGrowthTab": 6,
+   "NewbieInstructionsTab": 6,
+   "NewbieValkyrjaTab": 10,
+   "ActivityLoginTab": 0,
+   "NewbieWebsitesTab": 0
+  },
+  "NewbieLoginDialogBG": "SpriteOutput/NewbieLogin/ImgBG",
+  "NewbieLoginDialogLight": "SpriteOutput/NewbieLogin/ImgBGLight",
+  "NewbieLoginDialogTheme": "SpriteOutput/NewbieLogin/ImgTheme",
+  "NewbieLoginDialogTitle": "SpriteOutput/NewbieLogin/ImgTitle",
+  "NewbieLoginDialogFigure": "SpriteOutput/AvatarCardFigures/60403"
+ },
+ "FeatureUnlockLevel": {
+  "10": "UIFeature_Daily",
+  "12": "UIFeature_Base",
+  "15": "UIFeature_Bounty",
+  "20": "UIFeature_Befall"
+ },
+ "ComboEvaluation": [
+  10,
+  20,
+  30,
+  40,
+  50
+ ],
+ "ComboNumFrameColor": [
+  "#AEAEAECC",
+  "#89EDBFCC",
+  "#64EDFECC",
+  "#FF99FFCC",
+  "#FFCC00CC",
+  "#FF6633FF"
+ ],
+ "EliteAbilityIcon": {
+  "Elite_Fast": "SpriteOutput/InLevel/EliteIcon/Elite_Fast",
+  "Elite_Fever": "SpriteOutput/InLevel/BuffIcon/Buff_TM_02g",
+  "Elite_Power": "SpriteOutput/InLevel/EliteIcon/Elite_Power",
+  "Elite_Rampage": "SpriteOutput/InLevel/EliteIcon/Elite_Rampage",
+  "Elite_RangeAttackShield": "SpriteOutput/InLevel/EliteIcon/Elite_RangeAttackShield",
+  "Elite_SPBurn": "SpriteOutput/InLevel/EliteIcon/Elite_SPBurn",
+  "Elite_Bramble": "SpriteOutput/InLevel/EliteIcon/Elite_Bramble",
+  "Elite_InverseTimeSpace": "SpriteOutput/InLevel/EliteIcon/Elite_InverseTimeSpace",
+  "Elite_ImmuneWitchTime": "SpriteOutput/InLevel/EliteIcon/Elite_ImmuneWitchTime",
+  "Elite_Teleport": "SpriteOutput/InLevel/EliteIcon/Elite_Teleport",
+  "Elite_HeavyHit": "SpriteOutput/InLevel/EliteIcon/Elite_Power",
+  "Elite_Revenge": "SpriteOutput/InLevel/EliteIcon/Elite_Revenge",
+  "Elite_Bless": "SpriteOutput/InLevel/EliteIcon/Elite_Bless",
+  "Elite_SpeedDown": "SpriteOutput/InLevel/EliteIcon/Elite_SpeedDown",
+  "Elite_Shelter": "SpriteOutput/InLevel/EliteIcon/Elite_Shelter",
+  "Elite_Night": "SpriteOutput/InLevel/EliteIcon/Elite_Blur",
+  "Elite_Blur": "SpriteOutput/InLevel/EliteIcon/Elite_Blur",
+  "Elite_IntervalBramble": "SpriteOutput/InLevel/EliteIcon/Elite_IntervalBramble",
+  "Elite_ImmuneDebuff": "SpriteOutput/InLevel/EliteIcon/Elite_ImmuneDebuff",
+  "Elite_LockMove": "SpriteOutput/InLevel/EliteIcon/Elite_LockMove",
+  "Elite_LockSkillButton": "SpriteOutput/InLevel/EliteIcon/Elite_LockSkillButton",
+  "Elite_FrontShield": "SpriteOutput/InLevel/EliteIcon/Elite_FrontShield",
+  "Elite_SoulLink": "SpriteOutput/InLevel/BuffIcon/Buff_NS_03",
+  "Elite_HealArea": "SpriteOutput/InLevel/BuffIcon/Buff_TM_01",
+  "Elite_BlackCore": "SpriteOutput/InLevel/BuffIcon/Buff_NS_02",
+  "Elite_FireRing": "SpriteOutput/InLevel/BuffIcon/Buff_YS_01",
+  "Elite_IceWave": "SpriteOutput/InLevel/BuffIcon/Buff_YS_02",
+  "Elite_ThunderDown": "SpriteOutput/InLevel/BuffIcon/Buff_YS_03",
+  "Elite_Yandere": "SpriteOutput/InLevel/BuffIcon/Buff_NW_01",
+  "Elite_Tsundere": "SpriteOutput/InLevel/BuffIcon/Buff_NW_02",
+  "Elite_Lord": "SpriteOutput/InLevel/EliteIcon/Elite_Lord",
+  "Elite_Wizard": "SpriteOutput/InLevel/EliteIcon/Elite_Wizard",
+  "Elite_GatherEnergy": "SpriteOutput/InLevel/EliteIcon/Elite_GatherEnergy",
+  "Elite_Eternity": "SpriteOutput/InLevel/EliteIcon/Elite_Eternity",
+  "Elite_Magnetic": "SpriteOutput/InLevel/EliteIcon/Elite_Magnetic",
+  "Elite_Curse": "SpriteOutput/InLevel/EliteIcon/Elite_Curse",
+  "Elite_Holy": "SpriteOutput/InLevel/EliteIcon/Elite_Holy",
+  "Elite_Shock": "SpriteOutput/InLevel/EliteIcon/Elite_Shock",
+  "Elite_SoulOfSteel": "SpriteOutput/InLevel/EliteIcon/Elite_SoulOfSteel",
+  "Elite_Miasma": "SpriteOutput/InLevel/EliteIcon/Elite_Miasma",
+  "Elite_Integrity": "SpriteOutput/InLevel/EliteIcon/Elite_Integrity",
+  "Elite_TrashIce": "SpriteOutput/InLevel/EliteIcon/Elite_TrashIce",
+  "Elite_LightShield": "SpriteOutput/InLevel/EliteIcon/Elite_LightShield",
+  "Elite_Reflect": "SpriteOutput/InLevel/EliteIcon/Elite_Reflect",
+  "Elite_Duel": "SpriteOutput/InLevel/EliteIcon/Elite_Duel",
+  "Elite_Excite": "SpriteOutput/InLevel/EliteIcon/Elite_Excite",
+  "Elite_Hide": "SpriteOutput/InLevel/EliteIcon/Elite_Hide",
+  "Elite_SuperShield": "SpriteOutput/InLevel/EliteIcon/Elite_ImmuneDebuff"
+ },
+ "EliteAbilityText": {
+  "Elite_Fast": "Elite_Fast_Name",
+  "Elite_Fever": "Elite_Fever_Name",
+  "Elite_Power": "Elite_Power_Name",
+  "Elite_Rampage": "Elite_Rampage_Name",
+  "Elite_RangeAttackShield": "Elite_RangeAttackShield_Name",
+  "Elite_SPBurn": "Elite_SPBurn_Name",
+  "Elite_Bramble": "Elite_Bramble_Name",
+  "Elite_InverseTimeSpace": "Elite_InverseTimeSpace_Name",
+  "Elite_ImmuneWitchTime": "Elite_ImmuneWitchTime_Name",
+  "Elite_Teleport": "Elite_Teleport_Name",
+  "Elite_HeavyHit": "Elite_HeavyHit_Name",
+  "Elite_Revenge": "Elite_Revenge_Name",
+  "Elite_Bless": "Elite_Bless_Name",
+  "Elite_SpeedDown": "Elite_SpeedDown_Name",
+  "Elite_Shelter": "Elite_Shelter_Name",
+  "Elite_Night": "Elite_Night_Name",
+  "Elite_Blur": "Elite_Blur_Name",
+  "Elite_IntervalBramble": "Elite_IntervalBramble_Name",
+  "Elite_ImmuneDebuff": "Elite_ImmuneDebuff_Name",
+  "Elite_LockMove": "Elite_LockMove_Name",
+  "Elite_LockSkillButton": "Elite_LockSkillButton_Name",
+  "Elite_FrontShield": "Elite_FrontShield_Name",
+  "Elite_SoulLink": "Elite_SoulLink_Name",
+  "Elite_HealArea": "Elite_HealArea_Name",
+  "Elite_BlackCore": "Elite_BlackCore_Name",
+  "Elite_FireRing": "Elite_FireRing_Name",
+  "Elite_IceWave": "Elite_IceWave_Name",
+  "Elite_ThunderDown": "Elite_ThunderDown_Name",
+  "Elite_Yandere": "Elite_Yandere_Name",
+  "Elite_Tsundere": "Elite_Tsundere_Name",
+  "Elite_Lord": "Elite_Lord_Name",
+  "Elite_Wizard": "Elite_Wizard_Name",
+  "Elite_GatherEnergy": "Elite_GatherEnergy_Name",
+  "Elite_Eternity": "Elite_Eternity_Name",
+  "Elite_Magnetic": "Elite_Magnetic_Name",
+  "Elite_Curse": "Elite_Curse_Name",
+  "Elite_Holy": "Elite_Holy_Name",
+  "Elite_Shock": "Elite_Shock_Name",
+  "Elite_SoulOfSteel": "Elite_SoulOfSteel_Name",
+  "Elite_Miasma": "Elite_Miasma_Name",
+  "Elite_Integrity": "Elite_Integrity_Name",
+  "Elite_TrashIce": "Elite_TrashIce_Name",
+  "Elite_LightShield": "Elite_LightShield_Name",
+  "Elite_Reflect": "Elite_Reflect_Name",
+  "Elite_Duel": "Elite_Duel_Name",
+  "Elite_Excite": "Elite_Excite_Name",
+  "Elite_Hide": "Elite_Hide_Name",
+  "Elite_SuperShield": "Elite_SuperShield_Name"
+ },
+ "ShieldTypeColor": [],
+ "MonsterStateIcon": {
+  "Boss_100_AddAttack": "SpriteOutput/InLevel/BuffIcon/Buff_WS_02",
+  "Boss_100_AddDefence": "SpriteOutput/InLevel/BuffIcon/Buff_WS_03",
+  "Boss_100_AddSpeed": "SpriteOutput/InLevel/BuffIcon/Buff_WS_01"
+ },
+ "MonsterStateText": {
+  "Boss_100_AddAttack": "Boss_100_AddAttack_Name",
+  "Boss_100_AddDefence": "Boss_100_AddDefence_Name",
+  "Boss_100_AddSpeed": "Boss_100_AddSpeed_Name"
+ },
+ "EquipPowerUpBoostRateResult": [
+  100,
+  150,
+  200
+ ],
+ "GachaTimeTextID": [
+  "",
+  "Menu_Desc_GachaTimeOne",
+  "Menu_Desc_GachaTimeTwo",
+  "Menu_Desc_GachaTimeThree",
+  "Menu_Desc_GachaTimeFour",
+  "Menu_Desc_GachaTimeFive",
+  "Menu_Desc_GachaTimeSix",
+  "Menu_Desc_GachaTimeSeven",
+  "Menu_Desc_GachaTimeEight",
+  "Menu_Desc_GachaTimeNine",
+  "Menu_Desc_GachaTimeTen"
+ ],
+ "AvatarClassSkillIconPath": {
+  "Kiana_C2_PT": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Kiana",
+  "Kiana_C1_FX": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Kiana",
+  "Kiana_C4_YN": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Kiana",
+  "Kiana_C3_QN": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Kiana",
+  "Mei_C2_CK": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Mei",
+  "Mei_C3_WS": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Mei",
+  "Mei_C1_DH": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Mei",
+  "Mei_C4_LD": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Mei",
+  "Bronya_C1_ZP": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Bronya",
+  "Bronya_C2_BQ": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Bronya",
+  "Bronya_C3_JJ": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Bronya",
+  "Bronya_C4_BX": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Bronya",
+  "Bronya_C5_XT": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Bronya",
+  "Bronya_C6_HH": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Bronya",
+  "Himeko_C1_VV": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Himeko",
+  "Himeko_C2_NX": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Himeko",
+  "Himeko_C3_KZ": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Himeko",
+  "Himeko_C4_BZ": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Himeko",
+  "Sakura_C1_YS": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Sakura",
+  "Sakura_C2_ZF": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Sakura",
+  "Sakura_C3_GW": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Sakura",
+  "Theresa_C1_YD": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Theresa",
+  "Theresa_C2_TP": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Theresa",
+  "Theresa_C3_FY": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Theresa",
+  "Theresa_C4_JX": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Theresa",
+  "Theresa_C5_GM": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Theresa",
+  "Kallen_C1_KT": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Kallen",
+  "Kallen_C2_MC": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Kallen",
+  "Fuka_C1_FK": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Fuka",
+  "Fuka_C2_NL": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Fuka",
+  "Fuka_C3_ND": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Fuka",
+  "Fuka_C4_JW": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Fuka",
+  "Kiana_C5_YL": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Kiana",
+  "Kallen_C3_JK": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Kallen",
+  "Himeko_C5_NQ": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Himeko",
+  "Himeko_C6_SD": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Himeko",
+  "Rita_C2_LG": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Rita",
+  "Rita_C3_NP": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Rita",
+  "Rita_C4_DQ": "SpriteOutput/AvatarClassSkillIcon/Skill_Tattoo_Rita"
+ },
+ "ActivityStatusImgPath": [
+  "SpriteOutput/ActivityStatusImgs/MojiUnopen",
+  "SpriteOutput/ActivityStatusImgs/MojiOver",
+  "SpriteOutput/ActivityStatusImgs/MojiUnlock",
+  "SpriteOutput/ActivityStatusImgs/MojiUnopen",
+  ""
+ ],
+ "StigmataTypeIconPath": [
+  "",
+  "SpriteOutput/StigmataType/Stigmata1",
+  "SpriteOutput/StigmataType/Stigmata2",
+  "SpriteOutput/StigmataType/Stigmata3"
+ ],
+ "GachaTypeTitleFigures": [
+  "",
+  "SpriteOutput/GachaTypeFigures/TitleKakin1",
+  "SpriteOutput/GachaTypeFigures/TitleKakin2",
+  "SpriteOutput/GachaTypeFigures/TitleKakin3",
+  "SpriteOutput/GachaTypeFigures/TitleKakin4",
+  "SpriteOutput/GachaTypeFigures/TitleKakin5",
+  "SpriteOutput/GachaTypeFigures/TitleKakin5",
+  "SpriteOutput/GachaTypeFigures/TitleKakin5",
+  "",
+  "SpriteOutput/GachaTypeFigures/TitleKakin9",
+  "SpriteOutput/GachaTypeFigures/TitleKakin10",
+  "SpriteOutput/GachaTypeFigures/TitleKakin11",
+  "SpriteOutput/GachaTypeFigures/TitleKakin11",
+  "SpriteOutput/GachaTypeFigures/TitleKakin11"
+ ],
+ "MonthTextIDList": [
+  "",
+  "Menu_Desc_January",
+  "Menu_Desc_February",
+  "Menu_Desc_March",
+  "Menu_Desc_April",
+  "Menu_Desc_May",
+  "Menu_Desc_June",
+  "Menu_Desc_July",
+  "Menu_Desc_August",
+  "Menu_Desc_September",
+  "Menu_Desc_October",
+  "Menu_Desc_November",
+  "Menu_Desc_December"
+ ],
+ "EndlessGroupUnSelectColor": [
+  "",
+  "#96b1c0FF",
+  "#b4d35bFF",
+  "#18c7feFF",
+  "#ff63ffFF",
+  "#ff9900FF",
+  "#ff6d6dFF",
+  "#111111FF"
+ ],
+ "EndlessGroupBGColor": [
+  "",
+  "#9D9D9D80",
+  "#4DB10080",
+  "#2896FA80",
+  "#E01FFF80",
+  "#FF7D009B",
+  "#FF000080",
+  "#630068FF"
+ ],
+ "EndlessGroupSelectPrefabPath": [
+  "",
+  "SpriteOutput/EndlessGroup/IconGroup_1u",
+  "SpriteOutput/EndlessGroup/IconGroup_2u",
+  "SpriteOutput/EndlessGroup/IconGroup_3u",
+  "SpriteOutput/EndlessGroup/IconGroup_4u",
+  "SpriteOutput/EndlessGroup/IconGroup_5u",
+  "SpriteOutput/EndlessGroup/IconGroup_6u",
+  "SpriteOutput/EndlessGroup/IconGroup_7u"
+ ],
+ "EndlessGroupUnselectPrefabPath": [
+  "",
+  "SpriteOutput/EndlessGroup/IconGroup_1",
+  "SpriteOutput/EndlessGroup/IconGroup_2",
+  "SpriteOutput/EndlessGroup/IconGroup_3",
+  "SpriteOutput/EndlessGroup/IconGroup_4",
+  "SpriteOutput/EndlessGroup/IconGroup_5",
+  "SpriteOutput/EndlessGroup/IconGroup_6",
+  "SpriteOutput/EndlessGroup/IconGroup_7"
+ ],
+ "EndlessGroupUnopenPrefabPath": [
+  "",
+  "SpriteOutput/EndlessGroup/IconGroup_1b",
+  "SpriteOutput/EndlessGroup/IconGroup_2b",
+  "SpriteOutput/EndlessGroup/IconGroup_3b",
+  "SpriteOutput/EndlessGroup/IconGroup_4b",
+  "SpriteOutput/EndlessGroup/IconGroup_5b",
+  "SpriteOutput/EndlessGroup/IconGroup_6b",
+  "SpriteOutput/EndlessGroup/IconGroup_7b"
+ ],
+ "IslandVentureConditionText": [
+  "",
+  "IslandVentureAvatarID",
+  "IslandVentureAvatarEachLevel",
+  "IslandVentureAvatarOneLevel",
+  "IslandVentureAvatarTotalLevel",
+  "IslandVentureAvatarEachSTAR",
+  "IslandVentureAvatarOneSTAR",
+  "IslandVentureAvatarNum",
+  "IslandVentureAvatarAttributeNum",
+  "IslandVentureAvatarClassNum",
+  "IslandVentureAvatarAttributeNotSame",
+  "IslandVentureAvatarClassNotSame"
+ ],
+ "IslandAvatarEnhanceClassImage": [
+  "",
+  "SpriteOutput/CabinEnhance/StrengthenAvatarKiana",
+  "SpriteOutput/CabinEnhance/StrengthenAvatarMei",
+  "SpriteOutput/CabinEnhance/StrengthenAvatarBronya",
+  "SpriteOutput/CabinEnhance/StrengthenAvatarHimeko",
+  "SpriteOutput/CabinEnhance/StrengthenAvatarTheresa",
+  "SpriteOutput/CabinEnhance/StrengthenAvatarFuka"
+ ],
+ "OpenworldQuestTypeImgPath": [
+  "",
+  "SpriteOutput/OpenWorld/QuestType/IconQuestType01",
+  "SpriteOutput/OpenWorld/QuestType/IconQuestType02",
+  "SpriteOutput/OpenWorld/QuestType/IconQuestType03"
+ ],
+ "WeatherBgPath": [
+  "SpriteOutput/GeneralUI/Bg00",
+  "SpriteOutput/GeneralUI/Bg00",
+  "SpriteOutput/GeneralUI/Bg00",
+  "SpriteOutput/GeneralUI/Bg03",
+  "SpriteOutput/GeneralUI/Bg04",
+  "SpriteOutput/GeneralUI/Bg05",
+  "SpriteOutput/GeneralUI/Bg06",
+  "SpriteOutput/GeneralUI/Bg07",
+  "SpriteOutput/GeneralUI/Bg12",
+  "SpriteOutput/GeneralUI/Bg12",
+  "SpriteOutput/GeneralUI/Bg12",
+  "SpriteOutput/GeneralUI/Bg12",
+  "SpriteOutput/GeneralUI/Bg12",
+  "SpriteOutput/GeneralUI/Bg12",
+  "SpriteOutput/GeneralUI/Bg14",
+  "SpriteOutput/GeneralUI/Bg14",
+  "SpriteOutput/GeneralUI/Bg16",
+  "SpriteOutput/GeneralUI/Bg17",
+  "SpriteOutput/GeneralUI/Bg18",
+  "SpriteOutput/GeneralUI/Bg19",
+  "SpriteOutput/GeneralUI/Bg20",
+  "SpriteOutput/GeneralUI/Bg21",
+  "SpriteOutput/GeneralUI/Bg22",
+  "SpriteOutput/GeneralUI/Bg23",
+  "SpriteOutput/GeneralUI/BgDarkCloudsAM",
+  "SpriteOutput/GeneralUI/BgDarkCloudsPM"
+ ],
+ "AvatarClassDoNotShow": [],
+ "AvatarIdDoNotShow": [
+  512,
+  701
+ ],
+ "RarityColor": [
+  "",
+  "Green",
+  "Blue",
+  "Blue",
+  "Purple",
+  "Purple",
+  "Purple"
+ ],
+ "RarityIconPath": [
+  "SpriteOutput/InLevel/DropItemColor/Green",
+  "SpriteOutput/InLevel/DropItemColor/Green",
+  "SpriteOutput/InLevel/DropItemColor/Blue",
+  "SpriteOutput/InLevel/DropItemColor/Blue",
+  "SpriteOutput/InLevel/DropItemColor/Purple",
+  "SpriteOutput/InLevel/DropItemColor/Purple",
+  "SpriteOutput/InLevel/DropItemColor/Purple"
+ ],
+ "ItemRarityBGImgPath": [
+  "SpriteOutput/ItemFrame/FrameComWhite",
+  "SpriteOutput/ItemFrame/FrameComGreen",
+  "SpriteOutput/ItemFrame/FrameComBlue",
+  "SpriteOutput/ItemFrame/FrameComBlue",
+  "SpriteOutput/ItemFrame/FrameComPurple",
+  "SpriteOutput/ItemFrame/FrameComPurple",
+  "SpriteOutput/ItemFrame/FrameComPurple"
+ ],
+ "ItemRarityLightImgPath": [
+  "",
+  "SpriteOutput/ItemFrame/FrameComGreenLight",
+  "SpriteOutput/ItemFrame/FrameComBlueLight",
+  "SpriteOutput/ItemFrame/FrameComBlueLight",
+  "SpriteOutput/ItemFrame/FrameComPurpleLight",
+  "SpriteOutput/ItemFrame/FrameComPurpleLight",
+  "SpriteOutput/ItemFrame/FrameComPurpleLight"
+ ],
+ "QuestRarityLevelImgPath": [
+  "",
+  "SpriteOutput/OpenWorld/IconDifficultyLv1",
+  "SpriteOutput/OpenWorld/IconDifficultyLv2",
+  "SpriteOutput/OpenWorld/IconDifficultyLv3",
+  "SpriteOutput/OpenWorld/IconDifficultyLv4",
+  "SpriteOutput/OpenWorld/IconDifficultyLv5",
+  "SpriteOutput/OpenWorld/IconDifficultyLv6",
+  "SpriteOutput/OpenWorld/IconDifficultyLv7",
+  "SpriteOutput/OpenWorld/IconDifficultyLv8",
+  "SpriteOutput/OpenWorld/IconDifficultyLv9",
+  "SpriteOutput/OpenWorld/IconDifficultyLv10",
+  "SpriteOutput/OpenWorld/IconDifficultyLv11",
+  "SpriteOutput/OpenWorld/IconDifficultyLv12",
+  "SpriteOutput/OpenWorld/IconDifficultyLv13",
+  "SpriteOutput/OpenWorld/IconDifficultyLv14",
+  "SpriteOutput/OpenWorld/IconDifficultyLv15"
+ ],
+ "EasternerClassIDList": [
+  2,
+  4,
+  6
+ ],
+ "VentureDifficultyDesc": [
+  "",
+  "D",
+  "C",
+  "B",
+  "A",
+  "S",
+  "SS",
+  "SSS"
+ ],
+ "AvatarStarName": [
+  "",
+  "B",
+  "A",
+  "S",
+  "SS",
+  "SSS"
+ ],
+ "AvatarStarIcons": [
+  "",
+  "SpriteOutput/AvatarStar/Star_Avatar_1",
+  "SpriteOutput/AvatarStar/Star_Avatar_2",
+  "SpriteOutput/AvatarStar/Star_Avatar_3",
+  "SpriteOutput/AvatarStar/Star_Avatar_4",
+  "SpriteOutput/AvatarStar/Star_Avatar_5"
+ ],
+ "AntiCheat": {
+  "EnableListCheck": true,
+  "EnableListCheckQuit": false,
+  "EnableMemoryCheckQuit": false,
+  "EnableHashCheck": true,
+  "EnableHashCheckQuit": false,
+  "EnableJailBreakCheck": true,
+  "EnableJailBreakCheckQuit": false,
+  "MemoryCheckTime": 10,
+  "RequestTimeoutTime": 10,
+  "SendFileTimeoutTime": 10,
+  "LibList": [
+   "65e793ce10d663d2bf7bab23baf7f460b62f76d06d859d94e8e0e1d4",
+   "64e9938517d567d6a824a37faff7eb71a46e6e",
+   "64e9938519c466d2b079b165afeab675a9757dd061859396eca9f7c9",
+   "6bef9cd306c263d8a27eec7fb3",
+   "6bef9cd306c17ddaff79ad",
+   "6bef9cd80bc778c3a36bb669f2edf7",
+   "64e9938516d067c2a963a322bbfff560b16f75d57c",
+   "68f499850dc77fd8be66b122bbfff560b6707fdc6bc79491e1abe194f57fa2a477e39bcf13c46599a265"
+  ],
+  "ProcList": [
+   "60e793ce16c468dcb478",
+   "64e9938504cd6ad9b661ad62bbffe875eb6a75d26ac69099e0abfcc8f173aea66e",
+   "64e9938506dd4ac4a263b178bdf0ec",
+   "64e9938518cf68cfb668",
+   "64e9938517d567d6a824a37faff7eb71a46e6e",
+   "64e9938516d067c2a963a322bbfff560b16f75d57c",
+   "28e29fdf1f8a67d8b26bae23a8f3e82aad6179d2",
+   "64e993850ec464ddb86bad22a5f1ed7dac61",
+   "64e993850dc462c3b479ad6aa8b0ff64a86579d16a89869dff",
+   "64ee9bca0ac664c5b4",
+   "68f499850dc77fd8be66b122bbfff560b6707fdc6b",
+   "60e793ce0dd56ed2b56fb0",
+   "64e993851ddc61dfff6db762b8fff5"
+  ],
+  "JBCheckSkipVersionList": [
+   "9.3.5"
+  ],
+  "JBCheckSkipVersionAbove": 10
+ },
+ "AntiEmulator": {
+  "EnableListCheck": false,
+  "EnableFileCheck": true,
+  "FileCheckValueMin": 0,
+  "FileCheckValueMax": 0,
+  "DeviceModelList": [
+   "bignox Nexus"
+  ]
+ },
+ "CollectUIStatistics": false,
+ "TPModeAIAbilityName": "LevelAbility_DamageTakenReduceForFakeAllied",
+ "BaiduTiebaShareSwitch": true,
+ "DumpFileUploadUrl": "https://crash-upload.bh3.com/upload.php",
+ "BuglySupport": {
+  "SupportChannelMap": {
+   "UC": true,
+   "QIHOO": true,
+   "TENCENT": true
+  }
+ },
+ "TouchSelectMonsterRange": 15.0,
+ "EnableMonsterReuse": true,
+ "ExtraStoryMapPrefabsPath": {
+  "1": "Entities/ExtraStory/ExtraUIManager_1",
+  "2": "Entities/ExtraStory/ExtraUIManager_2",
+  "3": "Entities/ExtraStory/ExtraUIManager_Rogue",
+  "4": "Entities/ExtraStory/ExtraUIManager_Theresa",
+  "5": "Entities/ExtraStory/ExtraUIManager_Bronya",
+  "6": "Entities/ExtraStory/ExtraUIManager_BronyaCL",
+  "7": "Entities/ExtraStory/ExtraUIManager_Kallen",
+  "8": "Entities/ExtraStory/ExtraUIManager_KallenCL",
+  "9": "Entities/ExtraStory/ExtraUIManager_Fuka",
+  "10": "Entities/ExtraStory/ExtraUIManager_FukaCL",
+  "101": "Entities/ExtraStory/ExtraUIManager_Line_101",
+  "102": "Entities/ExtraStory/ExtraUIManager_Line_101_CL",
+  "103": "Entities/ExtraStory/ExtraUIManager_Line_103",
+  "104": "Entities/ExtraStory/ExtraUIManager_Line_103_CL",
+  "105": "Entities/ExtraStory/ExtraUIManager_Line_105",
+  "106": "Entities/ExtraStory/ExtraUIManager_Line_105_CL",
+  "107": "Entities/ExtraStory/ExtraUIManager_Line_107",
+  "108": "Entities/ExtraStory/ExtraUIManager_Line_107_CL",
+  "109": "Entities/ExtraStory/ExtraUIManager_Line_109",
+  "110": "Entities/ExtraStory/ExtraUIManager_Line_109_CL"
+ },
+ "DestroyExUIWhenExit_Android": false,
+ "DestroyExUIWhenExit_iOS": true,
+ "DestroyExUIWhenExit_Standalone": true,
+ "FilterClientSelfSensitiveWords": true,
+ "SpaceShipNewYearDecoratePrefabPath": "Stage/Stage_MainMenu_SpaceShip/MainMenu_NewYear_Sky_Summer",
+ "StorageSingleMaxSellCount": 100,
+ "EnableArmadaWar": false,
+ "PriceTierIconPath": {
+  "1": "HardCoinTier1",
+  "5": "HardCoinTier5",
+  "10": "HardCoinTier10",
+  "20": "HardCoinTier20",
+  "50": "HardCoinTier50",
+  "60": "HardCoinTier60",
+  "4": "HardCoinTier5",
+  "17": "HardCoinTier15",
+  "25": "HardCoinTier20",
+  "41": "HardCoinTier50",
+  "56": "HardCoinTier60"
+ },
+ "MonthRechargeJpyForAge": {
+  "15": 5000,
+  "19": 10000
+ },
+ "WechatShareAppId": {
+  "WechatShareAppIdMap": {
+   "Original": "wxc090bb4ff5c352e4",
+   "BILIBILI": "wx2124a566dc73ccd6",
+   "UC": "wx90321a9badd9c480",
+   "QIHOO": "wxe526796ea1177a93",
+   "TENCENT": "wx4455d7ea326eff3c",
+   "XIAOMI": "wxb1d652a47c78c94b",
+   "HUAWEI": "wxdc00edb934ba229d",
+   "VIVO": "wxac04d522ad6f1a6b",
+   "OPPO": "wxc8808e6015eeac6b",
+   "MEIZU": "wx173bfa5eafc05262",
+   "COOLPAD": "wxc090bb4ff5c352e4",
+   "LENOVO": "wxc090bb4ff5c352e4",
+   "GIONEE": "wxc090bb4ff5c352e4",
+   "BAIDU": "wxc090bb4ff5c352e4",
+   "WANDOUJIA": "wxc090bb4ff5c352e4",
+   "LESHI": "wxc090bb4ff5c352e4",
+   "JAPAN": "wxc090bb4ff5c352e4"
+  }
+ },
+ "SlopeWalking": {
+  "SlopYVelocity": 0.3,
+  "SlopeCameraAnglePercent": 0.5,
+  "SlopeCameraLerpTime": 0.5
+ },
+ "MP": {
+  "WeatherConfigPath": "Rendering/MainMenuAtmosphereConfig/Default",
+  "WeatherSceneID": 0,
+  "WeatherDayTime": 18,
+  "LobbySpaceship": {
+   "Pos": [
+    0.81,
+    -0.9,
+    9
+   ],
+   "Euler": [
+    0,
+    180,
+    0
+   ]
+  },
+  "LobbyCameraLookAt": {
+   "Pos": [
+    0.81,
+    1.57,
+    6
+   ],
+   "Euler": [
+    0,
+    0,
+    0
+   ]
+  },
+  "LobbyAvatarShowInfo": [
+   {
+    "Pos": [
+     2.0,
+     -0.5,
+     4.9
+    ],
+    "Euler": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "Pos": [
+     0.81,
+     -0.5,
+     4.9
+    ],
+    "Euler": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "Pos": [
+     -0.38,
+     -0.5,
+     4.9
+    ],
+    "Euler": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "LobbyBubbleLeftOffsetX": -0.35,
+  "LobbyBubbleRightOffsetX": -0.2,
+  "LevelBeginTime": 1.0,
+  "LevelBeginTimeOut": 30.0,
+  "AvatarBlackList": [],
+  "EquipmentBlackList": [],
+  "TeamSkillName": {
+   "101": "MP_TeamSkillName_PT",
+   "102": "MP_TeamSkillName_FX",
+   "103": "MP_TeamSkillName_YN",
+   "104": "MP_TeamSkillName_QN",
+   "111": "MP_TeamSkillName_KT",
+   "112": "MP_TeamSkillName_MC",
+   "201": "MP_TeamSkillName_CK",
+   "202": "MP_TeamSkillName_WS",
+   "203": "MP_TeamSkillName_DH",
+   "204": "MP_TeamSkillName_LD",
+   "301": "MP_TeamSkillName_ZP",
+   "302": "MP_TeamSkillName_BQ",
+   "303": "MP_TeamSkillName_JJ",
+   "311": "MP_TeamSkillName_XT",
+   "312": "MP_TeamSkillName_HH",
+   "304": "MP_TeamSkillName_BX",
+   "401": "MP_TeamSkillName_VV",
+   "402": "MP_TeamSkillName_NX",
+   "403": "MP_TeamSkillName_KZ",
+   "404": "MP_TeamSkillName_BZ",
+   "211": "MP_TeamSkillName_YS",
+   "212": "MP_TeamSkillName_ZF",
+   "213": "MP_TeamSkillName_GW",
+   "501": "MP_TeamSkillName_YD",
+   "502": "MP_TeamSkillName_TP",
+   "503": "MP_TeamSkillName_FY",
+   "504": "MP_TeamSkillName_JX",
+   "511": "MP_TeamSkillName_GM",
+   "601": "MP_TeamSkillName_FK",
+   "602": "MP_TeamSkillName_NL",
+   "603": "MP_TeamSkillName_ND",
+   "604": "MP_TeamSkillName_JW"
+  },
+  "TeamSkillDesc": {
+   "101": "MP_TeamSkillDesc_PT",
+   "102": "MP_TeamSkillDesc_FX",
+   "103": "MP_TeamSkillDesc_YN",
+   "104": "MP_TeamSkillDesc_QN",
+   "111": "MP_TeamSkillDesc_KT",
+   "112": "MP_TeamSkillDesc_MC",
+   "201": "MP_TeamSkillDesc_CK",
+   "202": "MP_TeamSkillDesc_WS",
+   "203": "MP_TeamSkillDesc_DH",
+   "204": "MP_TeamSkillDesc_LD",
+   "301": "MP_TeamSkillDesc_ZP",
+   "302": "MP_TeamSkillDesc_BQ",
+   "303": "MP_TeamSkillDesc_JJ",
+   "304": "MP_TeamSkillDesc_BX",
+   "311": "MP_TeamSkillDesc_XT",
+   "312": "MP_TeamSkillDesc_HH",
+   "401": "MP_TeamSkillDesc_VV",
+   "402": "MP_TeamSkillDesc_NX",
+   "403": "MP_TeamSkillDesc_KZ",
+   "404": "MP_TeamSkillDesc_BZ",
+   "211": "MP_TeamSkillDesc_YS",
+   "212": "MP_TeamSkillDesc_ZF",
+   "213": "MP_TeamSkillDesc_GW",
+   "501": "MP_TeamSkillDesc_YD",
+   "502": "MP_TeamSkillDesc_TP",
+   "503": "MP_TeamSkillDesc_FY",
+   "504": "MP_TeamSkillDesc_JX",
+   "511": "MP_TeamSkillDesc_GM",
+   "601": "MP_TeamSkillDesc_FK",
+   "602": "MP_TeamSkillDesc_NL",
+   "603": "MP_TeamSkillDesc_ND",
+   "604": "MP_TeamSkillDesc_JW"
+  },
+  "TeamSkillIcon": {
+   "101": "SpriteOutput/SkillIcons/Skill_Kiana_PT_005",
+   "102": "SpriteOutput/SkillIcons/Skill_Kiana_QN_004",
+   "103": "SpriteOutput/SkillIcons/Skill_Kiana_PT_004",
+   "104": "SpriteOutput/SkillIcons/Skill_Kiana_FX_001",
+   "111": "SpriteOutput/SkillIcons/Skill_Kallen_MC_004",
+   "112": "SpriteOutput/SkillIcons/Skill_Kallen_MC_004",
+   "201": "SpriteOutput/SkillIcons/Skill_Mei_CK_005",
+   "202": "SpriteOutput/SkillIcons/Skill_Mei_WS_004",
+   "203": "SpriteOutput/SkillIcons/Skill_Mei_CK_006",
+   "204": "SpriteOutput/SkillIcons/Skill_Mei_DH_004",
+   "301": "SpriteOutput/SkillIcons/Skill_Bronya_ZP_006",
+   "302": "SpriteOutput/SkillIcons/Skill_Bronya_BQ_004",
+   "303": "SpriteOutput/SkillIcons/Skill_Kiana_PT_006",
+   "304": "SpriteOutput/SkillIcons/Skill_Bronya_JJ_004",
+   "311": "SpriteOutput/SkillIcons/Skill_Bronya_BQ_004",
+   "312": "SpriteOutput/SkillIcons/Skill_Bronya_JJ_004",
+   "401": "SpriteOutput/SkillIcons/Skill_Himeko_VV_005",
+   "402": "SpriteOutput/SkillIcons/Skill_Himeko_BZ_002",
+   "403": "SpriteOutput/SkillIcons/Skill_Himeko_NX_002",
+   "404": "SpriteOutput/SkillIcons/Skill_Himeko_KZ_002",
+   "211": "SpriteOutput/SkillIcons/Skill_Mei_CK_005",
+   "212": "SpriteOutput/SkillIcons/Skill_Mei_WS_004",
+   "213": "SpriteOutput/SkillIcons/Skill_Mei_DH_004",
+   "501": "SpriteOutput/SkillIcons/Skill_Kiana_QN_003",
+   "502": "SpriteOutput/SkillIcons/Skill_Theresa_TP_004",
+   "503": "SpriteOutput/SkillIcons/Skill_Theresa_FY_004",
+   "504": "SpriteOutput/SkillIcons/Skill_Theresa_JX_004",
+   "511": "SpriteOutput/SkillIcons/Skill_Theresa_G<_004",
+   "601": "SpriteOutput/SkillIcons/Skill_Fuka_FK_004",
+   "602": "SpriteOutput/SkillIcons/Skill_Fuka_NL_004",
+   "603": "SpriteOutput/SkillIcons/Skill_Fuka_ND_004",
+   "604": "SpriteOutput/SkillIcons/Skill_Fuka_JW_004"
+  },
+  "LevelEndAvatarInfo": [
+   {
+    "Pos": [
+     1.2,
+     0,
+     -1.0
+    ],
+    "Euler": [
+     0,
+     -17,
+     0
+    ]
+   },
+   {
+    "Pos": [
+     0,
+     0,
+     0
+    ],
+    "Euler": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "Pos": [
+     -1.2,
+     0,
+     -1.0
+    ],
+    "Euler": [
+     0,
+     17,
+     0
+    ]
+   }
+  ],
+  "LevelEndAvatarWinAnim": "StandBy",
+  "LevelEndAvatarLoseAnim": "Fail",
+  "LevelEndTimeOut": 10,
+  "InviteWidgetTime": 8,
+  "InviteWidgetShorterTime": 4,
+  "InviteWidgetInterval": 4,
+  "InviteDialogBlackList": [],
+  "MTU": 576,
+  "ENetEnableCompression": true,
+  "ENetEnableCRC": true,
+  "ENetCustomTimeOut": true,
+  "ENetCustomTimeOutMin": 10000,
+  "ENetCustomTimeOutMax": 20000,
+  "MVPCoefficients": [
+   10000,
+   0.5,
+   0.1,
+   0.1,
+   0.2,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "Tutorials": [
+   {
+    "Title": "MPTutorialTitle01",
+    "Content": "MPTutorialContent01",
+    "Sprite": "SpriteOutput/TutorialsDialogPic/MpTutorialsPic01"
+   },
+   {
+    "Title": "MPTutorialTitle02",
+    "Content": "MPTutorialContent02",
+    "Sprite": "SpriteOutput/TutorialsDialogPic/MpTutorialsPic02"
+   },
+   {
+    "Title": "MPTutorialTitle03",
+    "Content": "MPTutorialContent03",
+    "Sprite": "SpriteOutput/TutorialsDialogPic/MpTutorialsPic03"
+   },
+   {
+    "Title": "MPTutorialTitle04",
+    "Content": "MPTutorialContent04",
+    "Sprite": "SpriteOutput/TutorialsDialogPic/MpTutorialsPic04"
+   }
+  ]
+ },
+ "Notification": {
+  "LunchTime": 720,
+  "DinnerTime": 1080,
+  "MealLevel": 15,
+  "SkillPointLevel": 50,
+  "RecallTimeList": []
+ },
+ "OpenWorldInfo": {
+  "FirstEnterCgId": 40023,
+  "BossMaxDamagePercent": 34,
+  "ServantSkillTypeIconList": [
+   "",
+   "ServantSkillType01",
+   "ServantSkillType04",
+   "ServantSkillType03",
+   "ServantSkillType02",
+   "ServantSkillType02",
+   "ServantSkillType03",
+   "ServantSkillType03",
+   "ServantSkillType03"
+  ],
+  "ServantSkillTypeColorList": [
+   "",
+   "#00c3ffff",
+   "#ff7699ff",
+   "#a4e444ff",
+   "#6384ffff",
+   "#6384ffff",
+   "#a4e444ff",
+   "#a4e444ff",
+   "#a4e444ff"
+  ],
+  "EntranceCoverPathList": [
+   "",
+   "SpriteOutput/ChapterCover/ExtraStory/PicExtraStory3",
+   "SpriteOutput/ChapterCover/ExtraStory/PicExtraStory3",
+   "SpriteOutput/ChapterCover/ExtraStory/PicExtraStory3",
+   "SpriteOutput/ChapterCover/ExtraStory/PicExtraStory7",
+   "SpriteOutput/ChapterCover/ExtraStory/PicExtraStory7"
+  ],
+  "SubTitleIconPathList": [
+   "",
+   "SpriteOutput/ChapterCover/ExtraStory/SubTitle/SubTitleSakura01",
+   "SpriteOutput/ChapterCover/ExtraStory/SubTitle/SubTitleSakura02",
+   "SpriteOutput/ChapterCover/ExtraStory/SubTitle/SubTitleSakura03",
+   "SpriteOutput/ChapterCover/ExtraStory/SubTitle/SubTitleSakura04"
+  ]
+ },
+ "UnlockAvatarPlayCgInfo": {
+  "AllowUnlockPlayCg": true,
+  "UnlockAvatarIdCgList": [
+   {
+    "AvatarId": 211,
+    "CgId": 40030
+   }
+  ]
+ },
+ "ShopTypeAndName": {
+  "ShopTypeAndNameDict": {
+   "SHOP_EXTRASTORY": "ShopName5",
+   "SHOP_EXTRASTORY_ACTIVITY": "ShopName8"
+  }
+ },
+ "MaxGachaHistoryCount": 10,
+ "MaxSpecialHistoryCount": 10,
+ "UseLagecyStigmataAffixSystem": false,
+ "UseAffixTitle": false,
+ "UnlockRefineForStigmataStart2": 1,
+ "UnlockRefineForStigmataStart3": 1,
+ "UnlockRefineForStigmataStart4": 1,
+ "EndlessItemRemainTimeShowType": 1,
+ "ArmadaInfo": {
+  "ChatLinkTitleTextID": "ArmadaName",
+  "ChatLinkPattern": "(#1\\s?)(\\d+)",
+  "ChatHref": "ArmadaInvite",
+  "HandyStageWeather": "AirCity_Day"
+ },
+ "TeamBuffSetting": {
+  "DefaultMaxTeamBuffAmount": 18
+ },
+ "RogueEnemyEliteSkillMaxCount": 3,
+ "PacketConsumeAllOneFrameBeforeLogin": false,
+ "PacketConsumeAllOneFrameAfterLogin": false,
+ "FeedbackButtonEvent": {
+  "TextMapID": "Menu_Desc_DressWay2",
+  "EventUrl": "http://www.bh3.com/",
+  "OpenTimeString": "2017-05-04 15:05",
+  "CloseTimeString": "2017-05-05 04:15"
+ },
+ "Optimization": {
+  "AsyncOpenWorldUI_iOS": false,
+  "AsyncOpenWorldUI_Android": false,
+  "AsyncOpenWorldUI_Standalone": false,
+  "UnloadUnusedInLobbyPage": true,
+  "UnloadUnusedInAvatarOverviewPage": true,
+  "UnloadUnusedInAvatarOverviewPageChangeAvatar": false,
+  "DelaySavePlayerPrefs": true,
+  "DelaySavePlayerPrefsTime": 5,
+  "LoadJsonConfigOnDemand": true,
+  "EmptySceneFrameCount": 5
+ },
+ "SpecialGachaProbabilityLock": false,
+ "DifficultyMark": {
+  "Normal": "N",
+  "Hard": "H",
+  "Hell": "S",
+  "Nightmare": "M",
+  "Honkai": "X"
+ },
+ "Voice": {
+  "Enable": true,
+  "AppID": "1396460585",
+  "AppKey": "32c6cf9c3f993352b8a1b485777242fe"
+ },
+ "AudioPackageDownloadAfterFinishMissionID": 10031,
+ "PGSFeatures": {
+  "PGSAchieveIdDic": {
+   "50102": "CgkI-LXPjeEREAIQBg"
+  }
+ },
+ "InLevelCanvasWideScreenAspect": 1.85,
+ "InLevelCanvasScalerNormalValue": 0.12,
+ "InLevelCanvasScalerWideScreenValue": 0.9,
+ "MPSimulateAvatarTypeColorList": [
+  "",
+  "#FFB000FF",
+  "#FF003EFF",
+  "#00C3FFFF"
+ ],
+ "SealedAvatarTypeColorList": [
+  "",
+  "#FFBC0096",
+  "#FF172F96",
+  "#2480AB96"
+ ],
+ "SealedAvatarInfoColorList": [
+  "",
+  "#7B3D1EE6",
+  "#5F1860E6",
+  "#0B3965E6"
+ ],
+ "DayofWeekTextMap": [
+  "Menu_Label_Sunday",
+  "Menu_Label_Monday",
+  "Menu_Label_Tuesday",
+  "Menu_Label_Wednesday",
+  "Menu_Label_Thursday",
+  "Menu_Label_Friday",
+  "Menu_Label_Saturday"
+ ],
+ "OWServantPos": {
+  "ServantPositionDict": {
+   "UpperLeft": {
+    "Orientation": "Right",
+    "positionPoints": [
+     -240.0,
+     220.0
+    ]
+   },
+   "UpperRight": {
+    "Orientation": "Left",
+    "positionPoints": [
+     120.0,
+     220.0
+    ]
+   },
+   "BottomLeft": {
+    "Orientation": "Right",
+    "positionPoints": [
+     55.0,
+     -216.0
+    ]
+   },
+   "BottomRight": {
+    "Orientation": "Left",
+    "positionPoints": [
+     -80.0,
+     -216.0
+    ]
+   },
+   "MiddleCenter": {
+    "Orientation": "Left",
+    "positionPoints": [
+     0.0,
+     -216.0
+    ]
+   }
+  }
+ },
+ "ShortStoryBGPath": {
+  "101": "SpriteOutput/GeneralUI/ExBgBronyaCL",
+  "102": "SpriteOutput/GeneralUI/ExBgKallenCL"
+ },
+ "HallowmasEvent": {
+  "AvatarBtnSelectPath": "event/Immediately/ValkyrjaSelect",
+  "AvatarBtnUnselectPath": "event/Immediately/ValkyrjaUnselect",
+  "StorageBtnSelectPath": "event/Immediately/EquipmenSelect",
+  "StorageBtnUnselectPath": "event/Immediately/EquipemtUnselect",
+  "MapBtnSelectPath": "event/Immediately/AttackSelect",
+  "MapBtnUnselectPath": "event/Immediately/AttackUnselect",
+  "GachaBtnSelectPath": "event/Immediately/SupplySelect",
+  "GachaBtnUnselectPath": "event/Immediately/SupplyUnselect",
+  "IslandBtnSelectPath": "event/Immediately/BaseSelect",
+  "IslandBtnUnselectPath": "event/Immediately/BaseUnselect",
+  "ArmadaBtnSelectPath": "event/Immediately/ArmadaSelect",
+  "ArmadaBtnUnselectPath": "event/Immediately/ArmadaUnselect",
+  "OptionBtnsUnselectPath": "event/Immediately/SubBtnUnselect",
+  "OptionBtnsSelectPath": "event/Immediately/SubBtnSelect",
+  "OpenTimeString": "2017-10-20 04:00",
+  "CloseTimeString": "2017-10-31 04:00"
+ },
+ "ExtraActivityEvent": {
+  "ExtraActivityImgPathList": [
+   "SpriteOutput/EndlessGroup/IconGroup_1u",
+   "SpriteOutput/EndlessGroup/IconGroup_2u",
+   "SpriteOutput/EndlessGroup/IconGroup_3u",
+   "SpriteOutput/EndlessGroup/IconGroup_4u",
+   "SpriteOutput/EndlessGroup/IconGroup_5u",
+   "SpriteOutput/EndlessGroup/IconGroup_6u",
+   "SpriteOutput/EndlessGroup/IconGroup_7u"
+  ],
+  "ExtraActivityButtonPath": "SpriteOutput/InLevel/EliteIcon/Elite_LockSkillButton",
+  "OpenTimeString": "2017-09-11 15:05",
+  "CloseTimeString": "2018-03-13 04:15",
+  "GotoLink": "<type=\"7|4\" text=\"Obtain_Source_Desc_310701\"/>"
+ },
+ "FairEventNetworkErrorRetryThreshold": 10,
+ "UIConfigParams": {
+  "DormitoryQAvatarCollectionPageScrollViewPrefabPath": "UI/Menus/Widget/Dormitory/AvatarCollectionListRow",
+  "DormitoryQAvatarCollectionPageAvatarListLimit": 4,
+  "DormitoryComfortDialogTabItemDormitoryIconPath": "SpriteOutput/Dorm/TabType/IconDorm",
+  "DormitoryComfortDialogTabItemRoomIconPath": "SpriteOutput/Dorm/TabType/IconRoom"
+ },
+ "AvatarGalTouchSwitch": {
+  "BodyPartSwitches": {
+   "Face": false,
+   "Head": false,
+   "Chest": false,
+   "Stomach": false,
+   "Private": false,
+   "Arm": false,
+   "Leg": false
+  }
+ },
+ "SpringFestivalDecorate": {
+  "FireworkStartTime": "2018-05-18 15:00",
+  "FireworkEndTime": "2018-08-18 17:00",
+  "FireworkRatio": 0.8,
+  "MultiFireworkTime": []
+ },
+ "WorldBoss": {
+  "Tutorials": [
+   {
+    "Title": "WorldBossTutorialTitle01",
+    "Content1": "WorldBossTutorialContent101",
+    "Content2": "WorldBossTutorialContent102",
+    "Sprite": "UI/Worldboss/SpriteOutput/OperationPlan/Stage1"
+   },
+   {
+    "Title": "WorldBossTutorialTitle02",
+    "Content1": "WorldBossTutorialContent201",
+    "Content2": "WorldBossTutorialContent202",
+    "Sprite": "UI/Worldboss/SpriteOutput/OperationPlan/Stage2"
+   },
+   {
+    "Title": "WorldBossTutorialTitle03",
+    "Content1": "WorldBossTutorialContent301",
+    "Content2": "WorldBossTutorialContent302",
+    "Sprite": "UI/Worldboss/SpriteOutput/OperationPlan/Stage3"
+   },
+   {
+    "Title": "WorldBossTutorialTitle04",
+    "Content1": "WorldBossTutorialContent401",
+    "Content2": "WorldBossTutorialContent402",
+    "Sprite": "UI/Worldboss/SpriteOutput/OperationPlan/Stage4"
+   }
+  ]
+ },
+ "AvatarDefaultDressData": {
+  "AvatarDefaultDressDataDictionary": {}
+ },
+ "LevelMatrix": {
+  "FatigueColor": [
+   "#FF3E3EFF",
+   "#FFBB00FF",
+   "#7FBB00FF"
+  ],
+  "Tutorials": [
+   {
+    "Title": "Tutorial_LevelMatrix_Title_1001",
+    "Content": "Tutorial_LevelMatrix_1001",
+    "Sprite": "event/Immediately/LevelMatrix_Tutorial_01"
+   },
+   {
+    "Title": "Tutorial_LevelMatrix_Title_1002",
+    "Content": "Tutorial_LevelMatrix_1002",
+    "Sprite": "event/Immediately/LevelMatrix_Tutorial_02"
+   },
+   {
+    "Title": "Tutorial_LevelMatrix_Title_1003",
+    "Content": "Tutorial_LevelMatrix_1003",
+    "Sprite": "event/Immediately/LevelMatrix_Tutorial_03"
+   },
+   {
+    "Title": "Tutorial_LevelMatrix_Title_1004",
+    "Content": "Tutorial_LevelMatrix_1004",
+    "Sprite": "event/Immediately/LevelMatrix_Tutorial_04"
+   },
+   {
+    "Title": "Tutorial_LevelMatrix_Title_1005",
+    "Content": "Tutorial_LevelMatrix_1005",
+    "Sprite": "event/Immediately/LevelMatrix_Tutorial_05"
+   }
+  ]
+ },
+ "DisableHelperLevelIDList": [
+  10701,
+  10702,
+  10703,
+  10704,
+  10705,
+  10706,
+  10707,
+  10801,
+  10802,
+  10803,
+  10804,
+  10805,
+  10806,
+  10808,
+  10809,
+  10810
+ ],
+ "SpriteOverrideDict": {
+  "SpriteOutput/ChapterCover/Event/BookTestCover": "event/Immediately/BookEventTeamAttack01"
+ },
+ "CityEventGiftTypeSpritePath": [
+  "SpriteOutput/CityEvent/CityEventPresentType/IconType0",
+  "SpriteOutput/CityEvent/CityEventPresentType/IconType1",
+  "SpriteOutput/CityEvent/CityEventPresentType/IconType2",
+  "SpriteOutput/CityEvent/CityEventPresentType/IconType3",
+  "SpriteOutput/CityEvent/CityEventPresentType/IconType4",
+  "SpriteOutput/CityEvent/CityEventPresentType/IconType4"
+ ],
+ "CityEventGiftTypeTextMapID": [
+  "",
+  "CityEventGiftTypeFood",
+  "CityEventGiftTypeToy",
+  "CityEventGiftTypeDress",
+  "CityEventGiftTypeOther"
+ ],
+ "CityEventTutorials": [
+  {
+   "Title": "Tutorial_CityEvent_Title_1001",
+   "Content": "Tutorial_CityEvent_1001",
+   "Sprite": "SpriteOutput/TutorialsDialogPic/CityEventGuide01"
+  },
+  {
+   "Title": "Tutorial_CityEvent_Title_1002",
+   "Content": "Tutorial_CityEvent_1002",
+   "Sprite": "SpriteOutput/TutorialsDialogPic/CityEventGuide02"
+  },
+  {
+   "Title": "Tutorial_CityEvent_Title_1003",
+   "Content": "Tutorial_CityEvent_1003",
+   "Sprite": "SpriteOutput/TutorialsDialogPic/CityEventGuide03"
+  },
+  {
+   "Title": "Tutorial_CityEvent_Title_1004",
+   "Content": "Tutorial_CityEvent_1004",
+   "Sprite": "SpriteOutput/TutorialsDialogPic/CityEventGuide04"
+  }
+ ],
+ "StreamingAsb": {
+  "DisableCacheAsbAssetInOW": true,
+  "DisableAutoUnloadAsbInOW": false
+ },
+ "PhoneWeatherIconList": [],
+ "NumberTextID": [],
+ "StigmataTypeWikiIconPath": [
+  "",
+  "SpriteOutput/StigmataType/Stigmata1",
+  "SpriteOutput/StigmataType/Stigmata2",
+  "SpriteOutput/StigmataType/Stigmata3"
+ ],
+ "AvatarIdShowForDebug": [],
+ "CabinTypeDoNotShow": [],
+ "RitaBasePropertyEnhanceSwitch": false,
+ "ArmadaWarSHRankRequestCD": 0,
+ "ArmadaWarPlayerContributionRankRequestCD": 0,
+ "ArmadaWarArmadaRankRequestCD": 0,
+ "ArmadaWarTeamRequestCD": 0,
+ "ArmadaWarOpenSceneAnimDuration": 0,
+ "ArmadaWarJoinMessageCD": 0,
+ "DormitoryRoomEditBorderTraceYOffset": 0,
+ "MaxSpecialGachaHistoryCount": 0,
+ "CustomGachaOnlyShop": false,
+ "OpenWorldCookLock": false,
+ "facebookShare": false,
+ "UseRebootScene": false,
+ "OverseaPayShowList": [],
+ "ShowOverseaAccountState": false,
+ "OverseaPayThirdPartyOpen": false,
+ "GetPlayerInfoByTokenCheckTimeList": [],
+ "CgSrtDoNotDownload": [],
+ "SkipVideoIfStuckSecond": 0,
+ "LevelMatrixFatigueColor": [],
+ "ReclaimEventTutorials": [],
+ "RpgTaleTutorials": [],
+ "WikiTutorials": [],
+ "OWEndlessTutorials": [],
+ "AudioIgnoreList": [],
+ "OpenWorldMapColor": [],
+ "FixedUpdateTime": 0,
+ "RpgTaleMainPageBGM": [],
+ "RpgTaleMainPageBGMExit": [],
+ "RpgTaleBookPageCardList": [],
+ "RpgTaleBookPagePhotoFigureList": [],
+ "UserStat": {
+  "EnableListCheck": false,
+  "EnableListCheckQuit": false,
+  "EnableMemoryCheckQuit": false,
+  "EnableHashCheck": false,
+  "EnableHashCheckQuit": false,
+  "EnableJailBreakCheck": false,
+  "EnableJailBreakCheckQuit": false,
+  "MemoryCheckTime": 0.0,
+  "RequestTimeoutTime": 0.0,
+  "SendFileTimeoutTime": 0.0,
+  "LibList": [],
+  "ProcList": [],
+  "JBCheckSkipVersionList": [],
+  "JBCheckSkipVersionAbove": 0
+ },
+ "PlayerStat": {
+  "EnableListCheck": false,
+  "EnableFileCheck": false,
+  "FileCheckValueMin": 0,
+  "FileCheckValueMax": 0,
+  "DeviceModelList": []
+ },
+ "AvatarGalTouch": {
+  "BodyPartSwitches": {
+   "Face": false,
+   "Head": false,
+   "Chest": false,
+   "Stomach": false,
+   "Private": false,
+   "Arm": false,
+   "Leg": false
+  },
+  "RoleIDGalTouchBankMap": {
+   "1": "BK_VO_GalTouch_Kiana",
+   "2": "BK_VO_GalTouch_Mei",
+   "3": "BK_VO_GalTouch_Bronya",
+   "4": "BK_VO_GalTouch_Himeko",
+   "5": "BK_VO_GalTouch_Himeko",
+   "6": "BK_VO_GalTouch_Himeko",
+   "7": "BK_VO_GalTouch_Himeko",
+   "101": "BK_GalTouch",
+   "102": "BK_GalTouch"
+  }
+ }
+}

@@ -1,0 +1,1742 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": ".local-baseline/server19-dev/chapter1-remaining-ready/runtime-ready.json",
+      "size": 732,
+      "sha256": "072247671327b1d507eee9227ffceabfb05f317a1d6eb95115646db4450035e7"
+    },
+    {
+      "path": ".local-baseline/server19-dev/chapter1-unified-ready/v1/_exceloutputasset/avatarfragmentdata",
+      "size": 18826,
+      "sha256": "23e5c1d37194f7f187bbce637350a58ff9c586ee0716375b0fd38e6e13468aaa"
+    },
+    {
+      "path": ".local-baseline/server19-dev/chapter1-unified-ready/v1/_exceloutputasset/constvaluesclient",
+      "size": 16380,
+      "sha256": "a13b2d8b8996b75abc786d6ae2c77401b7d382b098388991219b7ed15202ef09"
+    },
+    {
+      "path": ".local-baseline/server19-dev/chapter1-unified-ready/v1/_exceloutputasset/materialdata",
+      "size": 504016,
+      "sha256": "c4d090d685cef1f91681de255f38a495782a34071c85a595764d7de35dac1143"
+    },
+    {
+      "path": ".local-baseline/server19-dev/chapter1-unified-ready/v1/_exceloutputasset/textmap",
+      "size": 3382321,
+      "sha256": "6770bda5c07041a112c701243803bdd2617403b4c1bb7d149e1c5de158c72dfd"
+    },
+    {
+      "path": ".local-baseline/server19-dev/cultivation-full-equipment-ready/matrix.json",
+      "size": 92368,
+      "sha256": "9bfc7e2e94f7f7efd986c88bf99d275ba01c58df4ca7fa0da73b280f10d1ee5c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/cultivation-full-equipment-ready/runtime-ready.json",
+      "size": 242,
+      "sha256": "6aa6aa72c3ea2034df6ac4960966bd0d227809a86ec5051ae714d0d41f66a0ce"
+    },
+    {
+      "path": ".local-baseline/server19-dev/equipment-chain-batch-ready-v3/matrix.json",
+      "size": 2210,
+      "sha256": "05b3536d9f1682a283753ca2bceeb9e27593633b0dfb7abe3f6858faa21a79d2"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/accountbuffeffect",
+      "size": 1218,
+      "sha256": "9df010e96d7ef9bc380c804a9e432c8b5a81515c94ddafa4c2763120faa95d2b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/actchallengedata",
+      "size": 16490,
+      "sha256": "5bb1e3bdf6bb271805294f48ea4413ba4ad5b35ec348744759149df3488e4a24"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/actdata",
+      "size": 14637,
+      "sha256": "e867e80651427f3b1e7d4c455e068dd49817a28d74c4bc70c94e143b78c27f4a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/activitybossrush",
+      "size": 3717,
+      "sha256": "8cf105f6ed17c9fb76161fb17acfe29d50be30a99489e692eb616ee7d6c330f3"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/activitychallengedata",
+      "size": 2723,
+      "sha256": "dafe725939c3408838cf9145bac8f263bb04c3195551d0d0549abc0f71cc24eb"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/affix_titlelevel",
+      "size": 12518,
+      "sha256": "f9b66c168c6fb4860df300f7f79756d76b4e870c95172c2d6e4a8443e945fa3c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/affixeffect",
+      "size": 1571,
+      "sha256": "130fa35cd8928b5e1df5e4fed385562837e17827416046c6747693a0f81cc057"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/affixlist",
+      "size": 68821,
+      "sha256": "76d9bba30dff5302e13736dca0bb480bb8640a4a7bad94f1fbc7f5a0e396d8f8"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/affixrecycle",
+      "size": 204,
+      "sha256": "e200bf6e1b9333c71f96934f1246b18a34207aeb2dfee140504d0b2dec5fa691"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/affixtitle",
+      "size": 12163,
+      "sha256": "dd294a2aba5cd2fda479d87a6693145cd7eda61647ad49dc0494fa2acf72d0db"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/affixtitleeffect",
+      "size": 7703,
+      "sha256": "e56707860685e5f97d083c7113da681c60d1aad4a2a0813228cfe67debfae98e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/affixtitleeffecttemplate",
+      "size": 486,
+      "sha256": "e8291ef124037dff1b067dec369561f5e64924b09ae50e8159960de847b8ecfc"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/affixtreenode",
+      "size": 1510,
+      "sha256": "65f842a5b93a23ad1d5222f0819b8be7527c69eaf918157204a3fb16d1a935ad"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadabossdata",
+      "size": 117,
+      "sha256": "cb8a2ed4ad3759261709d4d023337dce0fcf79e4d9018b29ce41371707f6728a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadacontactdata",
+      "size": 2741,
+      "sha256": "5afadc155f2465c871b87c208cc222c3570682d133e8b3c109979b303bde25e8"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadadata",
+      "size": 1217,
+      "sha256": "c2701fd561a5354026e9278ec658b30b05e0fb4bb8eabf83b4db5d764bde89d8"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadaexchequerdata",
+      "size": 2530,
+      "sha256": "dd862c31d333663d2ead7fa74440ff8e3b4c4eb7e9ccde7d8f6409883c4fd9de"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadagriddata",
+      "size": 903,
+      "sha256": "b79719a9e027b9215b768220f6c3811a7f11cb1258bac5dcc57932b37a7a4ee8"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadahangardata",
+      "size": 119,
+      "sha256": "0759554052c7d009517204b64a84c6a5d7a0d78ffc1348381f76f35bf8a40193"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadastagebossdata",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadastageharddata",
+      "size": 15046,
+      "sha256": "556ef5c2c892584e7e56387d2a4a54d92aaf6e951e07cdc5aa7f1d4e90de035d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/armadaworkshopdata",
+      "size": 124,
+      "sha256": "f745fc820affecfd78e0f684cafdd85d8cbea5c46eb457906c22a5d84ea2a5a9"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/attackpunishdata",
+      "size": 763,
+      "sha256": "352dafc91a2a6bbc42e031c2254c40fefdb41d597f3a73bafdb3898eea23962e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/audiopackagedata",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarcarddata",
+      "size": 11324,
+      "sha256": "a940e06c9c3164393c14b2a3ba9cc7b3dd76b3bf9956e48fb446acde80488b7e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatardata",
+      "size": 19615,
+      "sha256": "60861cf19e87900b892aecd78a2f00d90f0d00a43f380cc4222f11ba25865a03"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatareffectinfo",
+      "size": 1808,
+      "sha256": "5546c4232e3a3efda80db389b98de6b4866c899ae962bf83ec85225c84443ee1"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarexdata",
+      "size": 2163,
+      "sha256": "f322bd3a298e2ce85a2ce7071a997cbb7a93af5d1530f72ed4287a756f0fa27b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarfragmentdata",
+      "size": 18826,
+      "sha256": "23e5c1d37194f7f187bbce637350a58ff9c586ee0716375b0fd38e6e13468aaa"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatargoodfeeldata",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarleveldata",
+      "size": 4657,
+      "sha256": "80f3ae65cb28f7fff7c78f39aee2fb008ff735284bcbec2572a0da192dade099"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarmodeldata",
+      "size": 238282,
+      "sha256": "1d038ddf8a54039d66b8a346ee8ff4e8b5aa1f0ca62a97fa4b210e6b215e463c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarnewbiedata",
+      "size": 222,
+      "sha256": "521ae6317d9c146cb5dc1ccffb1e9b139bd808db7b37686952bb068dd6aaa3a1"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarsampledata",
+      "size": 11357,
+      "sha256": "799b433ff832f644be339f79080ceb5c3526982143233f19b33d309c69633af2"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarsharetext",
+      "size": 1403,
+      "sha256": "678beb4e5b2438e27ffd509e66cb6316f16c88c0d965ca2c2ed53ab0cf879b25"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarskilldata",
+      "size": 70976,
+      "sha256": "0f5822bde19695ea7b589f8ff812ef3e77fccc03feb1d1fb7b342737b666e503"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarskilldata.chars",
+      "size": 936,
+      "sha256": "e077f87df372a59ea3fd63a84cad77e83fddebfc727972e588d0e6084925d47a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarstardata",
+      "size": 63950,
+      "sha256": "a60e725474ef461dbf373d4654eb18355ef6af90564024a678da9736883a6a50"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarsubskilldata",
+      "size": 187273,
+      "sha256": "5ae2066044de3aacc4d59978b2c01af61216b20c312faf69237b7d8e84cc3591"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatarsubskillleveldata",
+      "size": 13756,
+      "sha256": "3a66c6d2c0e8cb8e56ad68679fce7f6c53774a68f97e8b81fa177d17b26f7fbe"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/avatartrialdata",
+      "size": 125508,
+      "sha256": "d5ae8374c25d3b816adc5f4ae27d282ec39fdf3d0039f5d1056572b4205f15b4"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/battledisplay",
+      "size": 151,
+      "sha256": "7055c7ea8f075dc9d693f5c2ac09744df161183c6e74819b751f2c304378cf47"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/battletypedata",
+      "size": 619,
+      "sha256": "613fca15802c9bf711a99431be0a2970e978391ed7036f93e4f16c319ec1840e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/blacklistdata",
+      "size": 27860,
+      "sha256": "eab92e0704507cb5140196370fff8781a24f6d8260a5c16178fd0c4bcf228c84"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/bossrushbufflist",
+      "size": 2853,
+      "sha256": "73f4e7cdcd6b74b507d5eeb747d8854513be01ea034e1de1d0983d4b47e3c2da"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/bossrushbuffpool",
+      "size": 408,
+      "sha256": "2c3fe4c2bed17ea10d0150788d204211b0ccd0033a91aa7ca2fa45bf854475ca"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabincollectcabindata",
+      "size": 6796,
+      "sha256": "e6f596904e8e01d367b187b54650c73111387631f2ad4d3986f669c258de7c72"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabindisjointequipmentdata",
+      "size": 99650,
+      "sha256": "e10860e444a27ffa35272fa2ec79f3cce0e2f18ea2209d028aacd6efb3ec7852"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabindispatchventuredata",
+      "size": 108707,
+      "sha256": "fddfdaff0df1292dabfb597df04956b41c41d7f6df30a14b406a4906a02dac56"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabinextendgradedata",
+      "size": 8822,
+      "sha256": "34ac613d683f264ed25f4f3a5049bc30e135c8abb97eac6f1f8702721a2d6c76"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabinleveldata",
+      "size": 74248,
+      "sha256": "e616cb597a6fd1d80fd3a81fc735bf8414c93165a5b5a4b8934bfb723ac8e499"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabinlist",
+      "size": 614,
+      "sha256": "0b8ead53971310be1aa58efdfc768bc56ca9572a91f3334aebfca1e2c30d78e8"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabinpowercostdata",
+      "size": 1129,
+      "sha256": "2a5646ed494297fee427f160554e8172c3ccd170be9f6ab97cc042dc1ba77cd6"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabintechtreedata",
+      "size": 100376,
+      "sha256": "88a32c277df73084e4d620b37b7afd782da07c63ba557ce4cda2f1f49ae3783e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabintimeprice",
+      "size": 223,
+      "sha256": "d1dc481408cfff0942d235f6be46ccf42ee9121109422b457c4d03173b9f85cb"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cabinventurerefreshdata",
+      "size": 318,
+      "sha256": "8f180807443ca9990a8b28c69192b069c9996292e8ca92284428afa1530f7e42"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/campdata",
+      "size": 3321,
+      "sha256": "7e6a7932b5fe0f9f977ac85edb29ec614fd8ef9f5ec41747f37bb643e2c969c2"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/campeffect",
+      "size": 2087,
+      "sha256": "0e47422d932912bc419da94c2b3327b99261072faf32fc44da59cfc673c9eb1d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/campwarphasedata",
+      "size": 11529,
+      "sha256": "d2a8fd778d2a34e557faa1c1111fb47cebb9fc416d12e7ee99fbb248b982c447"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/campwarrankreward",
+      "size": 16300,
+      "sha256": "a91f45836042f6ff05d47243ef10dc6d2123ded914720075e2cbcede379ce24b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/campwarschedule",
+      "size": 3166,
+      "sha256": "093c867b8b1030eb80cadca11e90d27a89ddeb76f58f194b7bf8f8f20ae507c3"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/campwarscorereward",
+      "size": 33578,
+      "sha256": "6628b4aaa2f9056cf07a572d06a9d245e0094f0b5c1838419bca377b365de8ce"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/cgdata",
+      "size": 14016,
+      "sha256": "76e904662fbde04b9707996ce2b3f869fa537cf907b57d9ab576f7a0a3807947"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/challengemissionlink",
+      "size": 3685,
+      "sha256": "82a8ebdc0a6fe23e9eca837219323947640c2aa0648a0c14f6d9f06ed7a625e4"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/challengemissionstepdata",
+      "size": 1400,
+      "sha256": "af81feb5c4fac82c576ecb25cc7defeefe8a211a870e2edb0c1bb40f63dd25e5"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/chapterdata",
+      "size": 993,
+      "sha256": "f0d99ae28a5c7c98188834222d98030c80bf4a71529a49c1831fd2078efcb2e1"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/classdata",
+      "size": 723,
+      "sha256": "192bff0bec47b951e0653e26c1621483d6e74d882cc8112b39c904c64b5941b7"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/constvaluesclient",
+      "size": 16380,
+      "sha256": "a13b2d8b8996b75abc786d6ae2c77401b7d382b098388991219b7ed15202ef09"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/currencyiconpath",
+      "size": 7143,
+      "sha256": "5029da8ba561c2977984c2866242d9907802f9ed7483e3f833ae8e4636d18981"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/defencepunishdata",
+      "size": 807,
+      "sha256": "807f7257f0babd3944fb8586f1049561745339f9c633251723fa1a0f1323deb7"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/dialogdata",
+      "size": 728857,
+      "sha256": "d4e1a150e953a50cdcb57fe69fe44abbea2dd500d9c2e144eeac20b9ada735de"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/dressdata",
+      "size": 20688,
+      "sha256": "b5c9ac469b172add16170e5881f122cf5cbef2d688425ee1f69669745228e0eb"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/dutydailydata",
+      "size": 290,
+      "sha256": "bda11b3c69f292f2cf7b4f49b1d54ee74f040f969e171653405e22b046eab390"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/dutyweeklydata",
+      "size": 120,
+      "sha256": "fab5f27a4e43d676dd579f72134ba913cf6fd75e3432e242166d28de8bf76fb0"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/dynamichardlvdata",
+      "size": 5341,
+      "sha256": "ebc1b7e50fde9b9d6b1fc3e636d6ac79c4a95231adc0d9734fe91610b866a5ac"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/eliteabilitydata",
+      "size": 11566,
+      "sha256": "04b68710bdb48363c01724bf0d7778efa22d558ab78b536ca863565a6dfef1f7"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/endlessdrop",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/endlessgroup",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/endlessitem",
+      "size": 3652,
+      "sha256": "d399414502090ffd96474b5ebf0eec3d074f9d1ba8d200d08bf97eb83206a872"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/endlesstype",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/equipfragdata",
+      "size": 17387,
+      "sha256": "676f3271a817a62bde5607b61158eead930e7738d617886eaa0c9130c7428714"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/equipmentleveldata",
+      "size": 15476,
+      "sha256": "480735d69e76d310c8caa0a79993bddd6d5b6572e04d56c11baa55452c86b25d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/equipmentsetdata",
+      "size": 35125,
+      "sha256": "3a6d9f0ae9c01395d2dbb45ced6e48c67f733b26f8026dc41de723e2d7361b2f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/equipmentskilldata",
+      "size": 77402,
+      "sha256": "2aef3d90f6c88a69c9e20b71e42b03599d2524613a3a6161ed8eed7164b12b77"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/evensigninrewarddata",
+      "size": 1327,
+      "sha256": "c2c6cb69ea2b3a1e9553b14d793f8f6c08338e0d1de78327074d45e94414d304"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/exbossconfig",
+      "size": 507,
+      "sha256": "4512f07443c88da11d12b367be53f0cfa8239bb1a158caa27583f8ee624723a1"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/exbossmonsterdata",
+      "size": 119291,
+      "sha256": "36d73a7bdf0b5975a1c48daee730e4292213116bf5be4c98bcb5674fd6c96d6c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/exbossrankreward",
+      "size": 1287,
+      "sha256": "f3764c53f3cdbd03e44e1c09a02c44ff170988dfdb258e5b019536e24897ab84"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/exbossscorereward",
+      "size": 5481,
+      "sha256": "17e8d4668e9eff526cf17e7f2e92182ad739afc35d770924af61d85f2dafd00b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastoryachieve",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastoryachievedisplay",
+      "size": 3967,
+      "sha256": "a1fda3e49791648d170010bb40b6806ee630549f503bf273713d5eca67685f9f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastoryachievegroup",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastoryact",
+      "size": 30252,
+      "sha256": "52ca088ffb0c5d81fbed93e3de4fde40c0bf186eaec7cb9fe37bc103ca68ff63"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastoryarea",
+      "size": 3059,
+      "sha256": "fbf692010dbbfb72500f48e1b2972eb694bc3d0a8fbe84e2b05815b3ccb22eb5"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastorychallengemode",
+      "size": 1669,
+      "sha256": "2a9c5475346d6d5427603e0313597118354d4b9d2c83816579e45142b27830f1"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastorychapter",
+      "size": 2101,
+      "sha256": "2857b0fd386ed619b572f33ad402bf73db42ad6bb8b0ec3056289c7e9a7d0b50"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastoryshortstory",
+      "size": 311,
+      "sha256": "7688a2ebabb8fe5a105e907d409a1b6f089ec3e3ba4da4b15ffd1e4f92e4433d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastorythemedata",
+      "size": 5693,
+      "sha256": "689c8d328bb31bd729918b3a385791dd2202741a972fc4b24337e12002566456"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/extrastorythemeschedule",
+      "size": 1323,
+      "sha256": "dc5ee1c63c63d7036236987625b120a6879765d285d3345d1d7e4c14261c1bed"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/faireventconfig",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/faireventschedule",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/fakeavatartrialdata",
+      "size": 895,
+      "sha256": "3a37501d11ac89a410d5db5de0fadf3bf479982ba1059a69815d7f82c86ebd1b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/framedata",
+      "size": 864,
+      "sha256": "01da02718f1b9b25d360a4fd04b3cdd0a5e3810eb8f1a9478adde8725d578fde"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/gachaentrancemanage",
+      "size": 2537,
+      "sha256": "7a21ce942f34f4c47b905f9911174bb21e28ea97047cffdf5e2094e3e9a21446"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/grandkey",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/grandkeybuff",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/huntleveldata",
+      "size": 923,
+      "sha256": "4bc46840b452297e0f9cc4e89c5c7a287280dbf3e39088bbfc1f5598242aff3a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/islandvisiteventdata",
+      "size": 5475,
+      "sha256": "aee0342b34d4a162b3bcb2e76b716180b3e7e71c958af39df549d62ea0120833"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/leveltrialdata",
+      "size": 41774,
+      "sha256": "816ffec3df49f0a2bead31441405360ad27cc7c7cdcc7a87f9ba9393caf377e4"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/linearmissiondata",
+      "size": 55303,
+      "sha256": "a9cb00bb49aed89273f6bd68e253ed2c00acc213f0e8982a5a8c9a21c137fd86"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/loadingtipdata",
+      "size": 4152,
+      "sha256": "472b26477afd6efb137c466b333d85957bf167389ab7d9f9362b0c5ead24e254"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/loginrewardschedule",
+      "size": 1903,
+      "sha256": "2bd17c624d8b4f898dc1a21e0f3bd059cac8ef64a9f7ab4d24e1c07dc34622d6"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/materialavatarexpbonusdata",
+      "size": 555,
+      "sha256": "8d251ac2d1b1e3d8d243e85f0bbf73301afd930f930babffeed4d906023520ef"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/materialbuildspeedupdata",
+      "size": 160,
+      "sha256": "77a9e908d1c8464f85067ba193f490494ba999793ab8b7a6ee348c35e31edb21"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/materialdata",
+      "size": 504016,
+      "sha256": "c4d090d685cef1f91681de255f38a495782a34071c85a595764d7de35dac1143"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/materialdeletedata",
+      "size": 3629,
+      "sha256": "1b1bd5aa63c592551aca7184f21e8fe995941d0d50f99d3118afe482908d694d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/materialexpbonusdata",
+      "size": 547,
+      "sha256": "8670fb470b2486716c75031c66e7748c0718962d464a4df48e7de613e20f1a84"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/materialusedata",
+      "size": 13138,
+      "sha256": "5c409055df1685dcc0b9edaa3d271bb7827ca6ecc5f278dfa3b22f00a2551378"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/materialventurespeedupdata",
+      "size": 161,
+      "sha256": "eef414bf0d27b30038882218506c9685a732034bc34ffdec80578094bc3bd38d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/medaldata",
+      "size": 24619,
+      "sha256": "3a67ee4345b4d878b6fd41a0b31f78821748afb5557e5217199279db3e56c836"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mentorevaluate",
+      "size": 216,
+      "sha256": "172f101bafaf14021dfd786d3c9f9fb41b35ad743a5fb813941f9b2921360b9c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mentorexamdata",
+      "size": 1155,
+      "sha256": "619e48d4c700fcb6923dd8f1c6d480a7157f5c191467f55590d0ae1d2e5db6bc"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mentorfameleveldata",
+      "size": 576,
+      "sha256": "144aea801c4bbf927ed6143fec5b11abb7df64ed9bf0b2256b4cea7ceacbc190"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mentorrewardattenuation",
+      "size": 1362,
+      "sha256": "2ba49eaa020c7dfdcb3ce8b5c2d5926a78199439760361d7112d9d435c99c485"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/minutechallengedata",
+      "size": 1446,
+      "sha256": "887cc0d36828b6f9818a54acc84cf099fb638167a1cd823387bc0cdfa895bfa5"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/missiondata",
+      "size": 950006,
+      "sha256": "e534511b0d3f66222df9894210bf89e57cdcec97d190f47ed28f2d9ba0d499e6"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/monsterconfigdata",
+      "size": 46983,
+      "sha256": "16c626d168a74eb98da503995d6c3324e60293ca16714be0172dbaad871383ac"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/monsteruidata",
+      "size": 26019,
+      "sha256": "d1a241a4612bd0e0e0944119b9e6b751cf31dfd1bd9463f2c5fe013d322510ca"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mplevel",
+      "size": 33596,
+      "sha256": "f90a9158a608943369452849e0018805afb392c3ac2690073b8750fa36de5086"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mpraidactivity",
+      "size": 5499,
+      "sha256": "20b58e6cd6eee37b33974f40c476a4d999a933fa61cfec842cebfb56b04a1c57"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mpraidrankdata",
+      "size": 214,
+      "sha256": "e0aa2b590265bf91a24ee2df19ea7ff1ca1edaa720ab93a4de17642aafbfb640"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mpraidrankreward",
+      "size": 584,
+      "sha256": "30db22e0c30f3640bb0999814283dac295ceeb5d53bba5a32c7d6fbcd9b94bf1"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mpraidscorereward",
+      "size": 675,
+      "sha256": "d336e23c7588dbc613fb396c3796cdc3326914dbcf218a3771bb62f75d773104"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mpraidseries",
+      "size": 412,
+      "sha256": "e36f37b6f377717b913428384d1552fb06f4e36754eedf3d2d2471ccd74e6c8d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mpskillsdata",
+      "size": 3954,
+      "sha256": "ce14fea51af488842e0cbcaa55855265ace3ed63dd7c6d8e7aecd0ff51ee4c13"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/mpstagedata",
+      "size": 135139,
+      "sha256": "10035c5718c6971aa30aa507aba6814130fca0e49f7c26260683a0458db0b77a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/naturecounter",
+      "size": 789,
+      "sha256": "0a89433009ac46f055f4b59477b98ca78dfa89b3d0166b87b235ae9bcb3f396e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/networkerrcodedata",
+      "size": 78472,
+      "sha256": "0eafea3b376651924b7d09556f9877e315f8ead39f470ec03e06b0151cc7980e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieavatarguide",
+      "size": 6496,
+      "sha256": "f1f34a76984510d8e97c123400604a92791377f713c94e93177c85f5236a631b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbiebattlebuff",
+      "size": 1754,
+      "sha256": "a8b035d617ba3d67520db0adb4a0c2bf12f06b272ae8216f410acff9799e634f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieequipadv",
+      "size": 11755,
+      "sha256": "4f527003250e8d4c474e1bfe57236278233cb5ab8510ad1c9a491eb5659600b6"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbiegroupadv",
+      "size": 12114,
+      "sha256": "7a08a9729eb463579db6f5e7b8ce53e265175ecfea54c70dbe3a275e16130d02"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieguidedialogue",
+      "size": 5714,
+      "sha256": "495aef48f6b9201d7a2ab6f7537d0fa545b8ed039665ed862559e458ad52c664"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieguidefaq",
+      "size": 14196,
+      "sha256": "7d044bd72b2a8fbf95ce35b3adc9a938992ea82b9df1885d003510fb84ee226e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieguidefaqlist",
+      "size": 2287,
+      "sha256": "376ddd52f53ef2b4b54165ef385e8d96e8ddf39768b44d3dceafc57ed4870156"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieguidelevelreward",
+      "size": 666,
+      "sha256": "2d5b4c7305af543afb9e541efca09d9b1e0985da596fc20f61bdc4cb1bc8ee21"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieguideloginreward",
+      "size": 738,
+      "sha256": "3538c83e2dd9632c029dd06dd8ed4483a133006303ca17cb8862e2d36639c596"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieguidequest",
+      "size": 1335,
+      "sha256": "8fddc156fa555d2777ad547e5bd1e29611ff3f723be4da80baad5350d8fd0b0d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newbieguidetutorial",
+      "size": 787,
+      "sha256": "ac677c6a2bf5c183040610680c928b045f594d327f1b12e2f03d5298d193577d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newfeatureguide",
+      "size": 1453,
+      "sha256": "3119ddbe2e5b07c94d21e53e518a0b453746ff37fe997d3424b3c2dbab675acb"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/newversionguide",
+      "size": 345,
+      "sha256": "cc29ef0d3acb5106a5a17e8699289f19c0ed8d87f4e15a5b547bb3853522f441"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/npclevellogic",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/oddsigninrewarddata",
+      "size": 1327,
+      "sha256": "976f124bfb80955ad45b7cc8af25bb0aa3bd245c05dea29c910571222f7b6330"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldarea",
+      "size": 383,
+      "sha256": "03676d03f32f4c6c271161ae861101f51ea900ec2eddb42ed10cb5b8d4f7e2d3"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldbossdata",
+      "size": 371,
+      "sha256": "da63f02d4ec902c380197a7b9525d74df44f8024b4ed764803dccc6003f47ee6"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldbossleveldata",
+      "size": 1562,
+      "sha256": "34bdcde5618fd1ba9d37d39d797f31358dedadd789e64c901a1a19b47ebf0bca"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldchapter",
+      "size": 136,
+      "sha256": "21629fd80af882056548bbfdc8ea67684630c77aa8d6e8e7e61b0025b9cda7fa"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldcookdata",
+      "size": 3901,
+      "sha256": "46996a31ff1811677b562dc1bff1c07f345bb7442dfc181e99fb6a74a2425af8"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldcycledata",
+      "size": 701,
+      "sha256": "d8a17d587d77eab7ca72000408a81ba1ec960ac4e156579058799b75a58b6ffb"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworlddynamichardlvdata",
+      "size": 6790,
+      "sha256": "b6adb4b810a8fe2d04c43a829523cb68d63ff771dc80041f82866f130463a7e9"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldeventdata",
+      "size": 230153,
+      "sha256": "527ae5af7e1623bbb32a8a8d73d60403da77ea5ca9f572160dc1f6773ca38a6d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldjudge",
+      "size": 692,
+      "sha256": "dc31ecb5cbd2fb5d96dff0ca47c8a1e029a9fbe68ecb3d8f70b5e42effce03e1"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldlocation",
+      "size": 1740,
+      "sha256": "57eea74d5954899e7bc04adb92563663b0b97697dc840de848d20ca64d919a06"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldoverviewdata",
+      "size": 657,
+      "sha256": "3b3e76ec3e90c185111098bbda61e49811a3c23fc41c9f036a8b7e2a1ddecdb6"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldquestbuffdata",
+      "size": 11605,
+      "sha256": "6cd1a92410758eb73cef84b2ca1285073efcc218faf76c99c59553d5eff78146"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldquestdata",
+      "size": 416364,
+      "sha256": "be23947bf89752ea6c85da4f079f928904a79ae733e986cdef1a5dc8c6288477"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldquestlevel",
+      "size": 7245,
+      "sha256": "676bfab7a2a42df76704e6aec1c53ed994b7a261e91b28a0671f1407d9b1a482"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldquestslot",
+      "size": 388,
+      "sha256": "3f81c569dff4c596e51508dbc396053d5dde34ee0056b5974962bdef3495bc8c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldsection",
+      "size": 2050,
+      "sha256": "572b9f78984dd3fa5c476c34c6ebea0aecdfffec2180a15d6157929b7ab4db87"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldstorydata",
+      "size": 30349,
+      "sha256": "e54d20ada0d2a165ac0fc4e058bca53901b33959168df5cd978bfef705d56492"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/openworldtreasureschedule",
+      "size": 469,
+      "sha256": "dce2b28a75fe4415df84f60eb537ec5758bf9fa681ac24424e05b8bf42c9302b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/orderclientdata",
+      "size": 405,
+      "sha256": "0ed014ad3af86e28c45f481c556da2d5800b28ebe91c659fdaa0d0a038ef6313"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/orderitemdata",
+      "size": 10212,
+      "sha256": "e56b67be2ed7392236e4af5afa799ebd650e836a1adb30d9fd1ea7218929e66b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/playergobackloginreward",
+      "size": 2565,
+      "sha256": "127a9c69f8b12c167768ccb48d80232983d94d44e576f65f69738513aa9b2793"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/playerleveldata",
+      "size": 8633,
+      "sha256": "6882a51159d65558deac3df8ed638aa8d60624e966cb7d7b089c470311e800f7"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/plotavatardata",
+      "size": 4398,
+      "sha256": "2371b7f6ea992cd56a52fe6a63eac64b6424105a567c972850e1e35b3ba4a62e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/plotdata",
+      "size": 34013,
+      "sha256": "a3d1e66654b999b9b67c64fbfdaa9e8b96bfbaa7c17c92339bf9605722b5023d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/powertypedata",
+      "size": 344,
+      "sha256": "b672fd9cbd5862c53998b58e031e09fcab27a01377b728a43c6587ff82c21f87"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/randomdialogdata",
+      "size": 2311776,
+      "sha256": "25c703bd018e3cdd1dc23ab30c0b5e3377b5dd5a3abb2199da0ef88438372481"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/randomhappeningdata",
+      "size": 61822,
+      "sha256": "5a30478de6392122ed9c84e203fbcf42811ccd708c5724fa735e872b585ed955"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/randomhidebranch_time",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/randomplotdata",
+      "size": 22678,
+      "sha256": "3b485e1e9442fc28bca50657288570c0067b3e9c30bb2030108ec5bdecd4c055"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/refreshtimetypedata",
+      "size": 708,
+      "sha256": "e53c8af03ef8601ca42d96dfa7bc163ba91286d62c6ca6928ba06d9f5e736ff1"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/relatedproducts",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/rewarddata",
+      "size": 2883129,
+      "sha256": "0d918d5315506f63da594eb3f3da36e8cfcbbecaf56b0ac1b49659821351b51d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/rogueactivecarddata",
+      "size": 22816,
+      "sha256": "aa5c7ef03357fa85e7eabd4ecf9a3e5744cff0da7159869fdf6bea9ea23cad1e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/rogueeliteabilitydata",
+      "size": 3350,
+      "sha256": "e8774fb35bcfc9c70ba23ebba922b45a8f7ce08398a0ce72edbb61a9868c6a55"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/rogueeliteabilitytypedata",
+      "size": 303,
+      "sha256": "7ee1bf651be37c57e6af91871cb86efa7d58733d90a2993b3d564329f5f08b79"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguegoodsdata",
+      "size": 19999,
+      "sha256": "f7257deab0f4890d104b3855f170d0140ed29eb331216c0f8e73aa6e700749c0"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguepricedata",
+      "size": 6204,
+      "sha256": "0b39d4aea40db0a657342291205e7a1c99c870bea3bfc94c1299b51591643e26"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguestageavatarposdata",
+      "size": 288,
+      "sha256": "505fd51711ae4ddf6735d6b53ed76101f5252fa61ebab524425a52359feed92b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguestagedata",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguestagedebuffdata",
+      "size": 2409,
+      "sha256": "b01202b1d6255a8fb791767323550d463027d35910f4b6339c3167bd8dc44127"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguestagehardleveldata",
+      "size": 272,
+      "sha256": "3df9d88a980857e2b45e05e991bd9ad4042e5a639f61a4dcfbde8a6a8bf6a834"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguestageluadata",
+      "size": 1729,
+      "sha256": "162a6f56fcc4810aef2571c781a7035d6b67caad22f27096075224addc60693d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguestoredata",
+      "size": 6265,
+      "sha256": "dd0c0b78b5f8c8d40a99c6853123c65b07a8a3a2ae6490dd89dcad787b43824f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/roguetriggerdata",
+      "size": 1511,
+      "sha256": "9de8a0f7ca2f17f3fa8a9bdddf8eaeb59de024cda4cf0f418f1aad7a53d5a36c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/sealedavatar",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/sealedstigmatadown",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/sealedstigmatamid",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/sealedstigmataup",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/sealedweapon",
+      "size": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/seasonconfig",
+      "size": 313,
+      "sha256": "3765323a59d476d2937039bc85013258d1d5375c32e530d9630395618f17f5d5"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/seasonevent",
+      "size": 2908,
+      "sha256": "758e3e4eb68dd62f496fe06acea90d25c432c927656e6aabf0cebc9f0c3998e0"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/seasonexp",
+      "size": 7080,
+      "sha256": "df2684a92d60578eb450c14970e55ba694965d0fbd530fc2ff14e2f5396e66a3"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/seasonrankreward",
+      "size": 3939,
+      "sha256": "ab73c64965bf0cb6ee09afd9e10b3510294a12abac676c204ff433f53a46569a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/seasonscorereward",
+      "size": 1471,
+      "sha256": "827d45e7a50c234da6cf3deb1c242bc151a1726eb1767df105503f0734ee8f9c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/seasonweek",
+      "size": 453,
+      "sha256": "06609fdd3ef7dc0401f2b822114d4a3022935be450367a9a3b76d10dca11594c"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/seriesdata",
+      "size": 26419,
+      "sha256": "81e2a4a75bf1ca473677801e66c9703d80e0ff5d50e903d75e256718a303e69a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/servant",
+      "size": 207,
+      "sha256": "4a1f86e98078671fbe926830785b241c08610f1e878d5f58ef8f56a53f48d98a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/servantdialog",
+      "size": 4336,
+      "sha256": "6d25a0c542ec2744f40ce039156e14d2a9cc45263de9ee73ba744f1a269b2b6d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/servantleveldata",
+      "size": 1312,
+      "sha256": "e3b5849cd10a5da7f99640b9744daeea512eb977006a55f84a2c42b8fb248fc2"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/servantskilldata",
+      "size": 3886,
+      "sha256": "533e2cbd2560a968eb63ce96bbd6e279cae77adb7fcfb7d8a74ebfaae07fddd8"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/servanttouch",
+      "size": 439,
+      "sha256": "46087cd2bde852fdb6e31d2e40f73a8b65a0542c96d24a1c89239f9e12e83059"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/sharedescribe",
+      "size": 2250,
+      "sha256": "24ca3ac22633284ba2487e05d22399ff3b04fded7b63c9d5df06fa8ec428dd88"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/sharespecial",
+      "size": 72,
+      "sha256": "55030573f3be45fdbf98639462216cf5e884d343beafd72222f2738e48f6bef4"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/shareswitch",
+      "size": 2426,
+      "sha256": "e9a4a0d3bf241a674031907e3a05640ea314adf68915df88b5165591f416a183"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/shopgoodsdata",
+      "size": 456376,
+      "sha256": "dd7dcf3a53c0f2637c353c011ab244f4aa1cd8f1447f1478ed95240a40129b74"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/shopgoodspricerate",
+      "size": 19330,
+      "sha256": "85a670700594916390d89bff5ec4b4661b1ca94d5c42e5de68f5d3d636aeff95"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/simulaterankreward",
+      "size": 3139,
+      "sha256": "a9f52536834e56095ce1f8ad855cf574c622de1ba79bd3459b9556354db31be4"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagechallengedata",
+      "size": 46920,
+      "sha256": "7f6b727499ffc8d3610ea779956eb169968d27bce46a9fc05ede6696f4da28b7"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagedata_main",
+      "size": 1827705,
+      "sha256": "6fca8725cbd2f2f5f9ad809283a6bbb8d29656523b8312e200f9a264e2123ee5"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagedata_story",
+      "size": 6211,
+      "sha256": "8acc4fb5befe69ed021c5ad47efb5e8f062d5834416186369155cf263b946803"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagedata_storymapped",
+      "size": 1404,
+      "sha256": "ee50b2df4808cdae1d4e1ee34f43b80c65df9e364c557aa6226226efa5175d5d"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagemaxscoredata",
+      "size": 5326,
+      "sha256": "465b344cf4c492a009fe218b208cc48cfbcf49df0a77cdef5899e74749f6f5cd"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagemultiteamdata",
+      "size": 1940,
+      "sha256": "75c7dd991aa0ac06ec37b2b820e6fa5dd1eb9e71497cb8a7059ec4341c8bb99f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stageresetcostdata",
+      "size": 2666,
+      "sha256": "0e06e4cb486ec2c043931c56aa1d13bee8b4d6c68aed8542aa50b73bb0cb9957"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagerestrictdata",
+      "size": 8068,
+      "sha256": "59219eb15ed37c4e0ba7ef04d90e8642849f197c9ca546d73c99e57967ae3122"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagerevivecostdata",
+      "size": 748,
+      "sha256": "5ca929c2e256aed467c06d9f436feedc8fa0eedfa59f260aca798ccd6cb28955"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stagetutorialdata",
+      "size": 1488,
+      "sha256": "ed54cb4a0afa98105c6e8776a727a4112a7d229ddce1826730b6a04468727248"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stigmataaffix",
+      "size": 28433,
+      "sha256": "91478efd31e45f1dace58bdaac7839952ea18c4161dd50dfe72481914cc0c86f"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stigmatadata",
+      "size": 1114287,
+      "sha256": "6cc5d131edeb30d0949cd26e9865cb371ab3e476b0ecf024104f4f75c1f9277a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/stigmatapositiondata",
+      "size": 169370,
+      "sha256": "8e9869f8a811331d8db617b095b2720fa44fbf2d198172ebd0724bbeb5f5f998"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/teambuffdata",
+      "size": 29368,
+      "sha256": "b4b12d22b6056a3bafb9ec94a3e38abbca33dd188adcdb33c6a4c80387cf93e9"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/textmap",
+      "size": 3382321,
+      "sha256": "6770bda5c07041a112c701243803bdd2617403b4c1bb7d149e1c5de158c72dfd"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/themebuffdata",
+      "size": 6585,
+      "sha256": "58f0505cb59ee680aa9119277b4059ed3b051f225a60da96fe4b4509d5618c3b"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/themestigmatagroup",
+      "size": 8117,
+      "sha256": "0ac42e2c300afa0a3a1c696bb2896cab69a938b09349e3f002938ee0e67653e0"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/touchbuffdata",
+      "size": 2112,
+      "sha256": "2331a94eeba1de0a593c25cc2c6cde0fd708560f6369266511cb6d8d16df8192"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/touchdata",
+      "size": 14758,
+      "sha256": "fbe345b2e1dd643d54919d02b0080bfa8b6c96c447237b433f6fd538c05c42fd"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/touchleveldata",
+      "size": 417,
+      "sha256": "ae714d53475de195a5e0a684d45fe75e5ec493910261d756b205d57e6021fded"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/tutorialdata",
+      "size": 31824,
+      "sha256": "207a17d7b980a708cfb471e1d1e0d4ff930cb8a7c58f308fd3e1c02e4d4edc4e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/tutorialstepdata",
+      "size": 196857,
+      "sha256": "be53d9bf4f241c091632cb3b5ca6b4d74ae5b874079310b3ffe802ffc0ffb546"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/uniquegoodsitemdata",
+      "size": 49,
+      "sha256": "fc3c741c94132ee4facf4a923250fb67b8848a3a5d469ed42321795f04491bd4"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/uniquemonsterdata",
+      "size": 111680,
+      "sha256": "c2ab88732fc0808dae5985a8a33db6b7c53bd2b33fad8ae091f3d7463216104a"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/unlockuidata",
+      "size": 765,
+      "sha256": "df9d6f4b82e31a8e1c6a079560b27cc11a8ce1e6d0f0a3b86bfdc9c14c25d1af"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/venturecabinbasedata",
+      "size": 5495,
+      "sha256": "43ebbbac3421d26d79d07e6118b458d8627f486e26486ce409cd6685903d96c0"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/virtualresources",
+      "size": 2269,
+      "sha256": "6c59b14a24ef40867361faf5811412c9fbb856c46df031b3af510c9958b4c948"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/warehouserequiredata",
+      "size": 19257,
+      "sha256": "03a337ff9a189bfc2b1ea98e577447b0e3b12b1af4baed358ab6daffbcbb0ef8"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/weapondata",
+      "size": 834078,
+      "sha256": "f092882849e6ed91e4e21eb2c4bf2bea615b79f81413b561a670111198c69f38"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/weekdayactivity",
+      "size": 278129,
+      "sha256": "c35785a6f09d074ada029e5a188b36ba4d21b7dd21ffcd3d31cc0ef76a3e4d54"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/weekdayactivityschedule",
+      "size": 16515,
+      "sha256": "9467cf6adb059018516570c69b7680584e5905b1cee2a7a6b360327290a03425"
+    },
+    {
+      "path": ".local-baseline/server19-dev/metadata-cg-icons-corrected/_exceloutputasset/wishingwellset",
+      "size": 7296,
+      "sha256": "76e8ee8c31185af95cc66f722b791d0f924b0122d8e8d4ca7be41289b145c139"
+    },
+    {
+      "path": ".local-baseline/server19-dev/sony-arm-supply/v1/bh3-server19-metadata/_exceloutputasset/cabinleveldata",
+      "size": 74248,
+      "sha256": "e616cb597a6fd1d80fd3a81fc735bf8414c93165a5b5a4b8934bfb723ac8e499"
+    },
+    {
+      "path": ".local-baseline/server19-dev/sony-human-fixes-v1/textmap",
+      "size": 4274918,
+      "sha256": "ec7e103f50a09ce81b97dc24be48d295e86a6d1bcaba04ae17be6b536753feb0"
+    },
+    {
+      "path": ".local-baseline/server19-dev/story-all-20261015/metadata/materialdata",
+      "size": 670318,
+      "sha256": "da0f3de2a4fad885cc84a213ba44dc8b039fb51ff9133bba77ab6ee17e82f1b4"
+    },
+    {
+      "path": ".local-baseline/server19-dev/story-all-20261015/metadata/textmap",
+      "size": 4275127,
+      "sha256": "b27f2b602cee4ccdd44b9bc3a4c4cb212af37431a5328665838bb82125d11c4e"
+    },
+    {
+      "path": ".local-baseline/server19-dev/story-all-20261015/runtime-ready.json",
+      "size": 2429,
+      "sha256": "1ce316393ab1c13de364475b390e1bf5e051a2b40b231f76290fe70b9c5b7be2"
+    },
+    {
+      "path": "build-capabilities.json",
+      "size": 794,
+      "sha256": "d9f3c3a66344ea6946087b736d7f05ffd4e864e5c2689c7d5de186d038f9124e"
+    },
+    {
+      "path": "data/endless-climate-calibration.json",
+      "size": 26738,
+      "sha256": "c91b0b3f0b81f3f3b702b307db6b39bcfbe2cd04c59d5b1bd84fa37bb2d7b480"
+    },
+    {
+      "path": "server19-run/endless-temperature-mapping-20261027/hp-only-delivery/catalog.json",
+      "size": 12788,
+      "sha256": "47f561209e74d56090721dadd6a6976e721a0b777aa99c34772ffa4dde03156a"
+    },
+    {
+      "path": "server19-run/equipment-eligibility-20261013/eligibility.json",
+      "size": 87702,
+      "sha256": "f9911a0a8ca1d05fadd5f2be455db67d593bd07c4571f3fef4ae78761c83170c"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/extra-achievement-catalog.json",
+      "size": 16346,
+      "sha256": "6143e9e13245434d162457a946b9a0c733c9c114d3022ed76f610f0ecbefff26"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/extrastoryachieve",
+      "size": 4425,
+      "sha256": "54c5db0ff2c45edd959030cd15b16b506e998e03353255bfea3e01e417bd9682"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/extrastoryachievedisplay",
+      "size": 3574,
+      "sha256": "7ab4a1dbb519e56d944f5a8bb1392aef5fff0d4d5cab499e67a5825708878b1e"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/extrastoryachievegroup",
+      "size": 1512,
+      "sha256": "71e0cdc290c7722cf9bc6ef4358de106dec28f13968bf58dcba8741fc681c216"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/extrastoryact",
+      "size": 8147,
+      "sha256": "35daa298b4c491dbd6c9209db516af317429927b527b29fd10b989aebc16f6ab"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/extrastoryarea",
+      "size": 3557,
+      "sha256": "7fc3559b2fad2ca0fff90edeaff98f0b22b2bbd0cb675dc761768db02e58b1a2"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/extrastorychapter",
+      "size": 2341,
+      "sha256": "677027f28ba6f023e4cde675f7490620395177847080b133ef749db6a8863b63"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/linearmissiondata",
+      "size": 88737,
+      "sha256": "77a14425a492f0860de1162af30f90c4a06a192f11a42fffa4d258e77138b323"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/plotavatardata",
+      "size": 6239,
+      "sha256": "cf90e5bd56d13a3945712a4043052551cc6afccbe2f187fa04981656fcdf454c"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/rewarddata",
+      "size": 3984429,
+      "sha256": "ddc958f852c196e0cecacb0521e744ceaed60715e0100cfa7175e44acafd7e05"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/runtime-ready.json",
+      "size": 4019,
+      "sha256": "0ed0ecf9c27d4d34e13fd67902181561681c61d024253fb35cbf878c0a6c1d44"
+    },
+    {
+      "path": "server19-run/kallen-20261025/all-open-delivery/stagedata_main",
+      "size": 2767331,
+      "sha256": "baf75448be7b02dbce46158d4bb6fc5db85615795aad7d0e657ac4d7eb2b8562"
+    },
+    {
+      "path": "server19-run/razer-migration-20261025/revive-diagnosis/stagerevivecostdata",
+      "size": 2142,
+      "sha256": "c2dc433f5b6d0946c62dbb267b0ea63dc6ca4fd63046979f870aa824cbe70e84"
+    },
+    {
+      "path": "server19-run/razer-migration-20261025/trial-policy/avatartrialdata",
+      "size": 251812,
+      "sha256": "4df82529acff03e867bbc28e7f3742a430c077ce684d7c7c4587c79dca0faee7"
+    },
+    {
+      "path": "server19-run/razer-migration-20261025/trial-policy/leveltrialdata",
+      "size": 78842,
+      "sha256": "1bd14371f1591b7b7664ba4aa0b3ffd14456c66f3ead1c64d550e5836ae97811"
+    },
+    {
+      "path": "server19-run/sakura-20261025/candidate-v1/_exceloutputasset/stigmatadata",
+      "size": 1114287,
+      "sha256": "6cc5d131edeb30d0949cd26e9865cb371ab3e476b0ecf024104f4f75c1f9277a"
+    },
+    {
+      "path": "server19-run/sakura-commissions-20261025/candidate-v3/catalog.json",
+      "size": 581610,
+      "sha256": "429a30822c90f4b54ae90233520638a11fe7ba66346da5ac9e80df180d66c850"
+    },
+    {
+      "path": "server19-run/sakura-cooking-20261026/catalog.json",
+      "size": 8453,
+      "sha256": "585d3dbfd4a9268f234267c5c61eaf921225af54051e4f4f96f1c39e0e4ae4a2"
+    },
+    {
+      "path": "server19-run/sakura-cycle4-20261026/candidate-v1/catalog.json",
+      "size": 48750,
+      "sha256": "69dba0ff3c1bbb58b6453351585bcc73bc657b047224d0d626e92ab0041c118c"
+    },
+    {
+      "path": "server19.py",
+      "size": 40364,
+      "sha256": "a4b4f03cad2cedadc06d1aa731bf825ad3bf8ab354c39411927e6f6fdea6813e"
+    },
+    {
+      "path": "server19_account_maintenance.py",
+      "size": 940,
+      "sha256": "ae05bba0a18cd747c75b108f12df987d5ed3adb9e1d4f0836328a025fb97e2cc"
+    },
+    {
+      "path": "server19_achievement.py",
+      "size": 5751,
+      "sha256": "a109f303104656ba10b39578741e0c4551729b0f4eeb3bb786137d700c37cfa0"
+    },
+    {
+      "path": "server19_avatar_cultivation.py",
+      "size": 11045,
+      "sha256": "2e0a3a6efbe582704ac840afeca7f1f5f97b49ec007b819a803d13f18ecef3d6"
+    },
+    {
+      "path": "server19_avatar_fragments.py",
+      "size": 2956,
+      "sha256": "5fe6ed27b659dff90ec4304a5be95c8d4a1539d516965fd78b9c1356586a41b1"
+    },
+    {
+      "path": "server19_avatar_skills.py",
+      "size": 13879,
+      "sha256": "97a38aa4c56e1c4adc9ab7a03937529c45b29c8c5068670cd51d94af3bfb23aa"
+    },
+    {
+      "path": "server19_avatar_teams.py",
+      "size": 8708,
+      "sha256": "be920c8e11937a2a1ab301bbb6afa5cf9b0fef51bdf4de74685dd31ca3dd29c5"
+    },
+    {
+      "path": "server19_battle_session.py",
+      "size": 2301,
+      "sha256": "58e7b18f9fffb7f8febc6f3e577fde42cd3dce418bb64053b03db405df0e2e09"
+    },
+    {
+      "path": "server19_build_capabilities.py",
+      "size": 1924,
+      "sha256": "3d183be6c388179a6cd310699fc76348cebc7f12b4e8566d18b844d7d445eb93"
+    },
+    {
+      "path": "server19_bulletin.py",
+      "size": 2848,
+      "sha256": "85dd69d0e37d24526c80e60818b705db5fca6d9bcbd307c4614806984bb11091"
+    },
+    {
+      "path": "server19_business_clock.py",
+      "size": 891,
+      "sha256": "db0e1c863db36f161a2fbfcd4e9642cd3c64c68d94f4220d856967abb7994900"
+    },
+    {
+      "path": "server19_cabin.py",
+      "size": 21268,
+      "sha256": "b8b134c8ccfa4aaf90f67235c8fc249388c3ae798a5b5531193bba85a6c3bfcd"
+    },
+    {
+      "path": "server19_commission_catalog.py",
+      "size": 2636,
+      "sha256": "4016cf780f34a573ad6434f0e45600173740b8e4194200f1a7da0609c95b3b55"
+    },
+    {
+      "path": "server19_commissions.py",
+      "size": 14685,
+      "sha256": "14dbf6ee9c52ea13059bdb028df84f2c2bbe8577ae4542d578a04c60da2c41b1"
+    },
+    {
+      "path": "server19_config_cache.py",
+      "size": 1057,
+      "sha256": "0bb7126646f239a2593e2f166faa8a6a531156f0bcd005dfc508dc4d3747951e"
+    },
+    {
+      "path": "server19_cooking.py",
+      "size": 3337,
+      "sha256": "d600c4844988ac2cbf3ddbc76b3173f0577549f8496d81eaec37eac0c70d7532"
+    },
+    {
+      "path": "server19_duty.py",
+      "size": 20146,
+      "sha256": "83ea8fe4be23f059dedd0c6cf4e995562837f229d43f669049588e8643239544"
+    },
+    {
+      "path": "server19_endless.py",
+      "size": 14629,
+      "sha256": "3704cdd6e32b903ec611ddd9349d1e43a69de3f62e0e823013cde617431053d0"
+    },
+    {
+      "path": "server19_endless_climate.py",
+      "size": 6429,
+      "sha256": "f370fd1815d3a44cd4037d1b348efaab1225fa4d46bcc773adbd669085be92b8"
+    },
+    {
+      "path": "server19_equipment.py",
+      "size": 33060,
+      "sha256": "d512c3b3820cb1ae3371df575a92ee505d7f09339c88f2c329cddcc859e0f517"
+    },
+    {
+      "path": "server19_exchange.py",
+      "size": 5633,
+      "sha256": "ab7636aaf0c81476a2a0b904f7dd2e74f50aa1a02424d37d12c462b7f2bca1fe"
+    },
+    {
+      "path": "server19_extra_achievements.py",
+      "size": 2145,
+      "sha256": "3751c647a5a2f9ed2b1807d40e17371c94c27b7e4a10d7cf4cc986080d43e702"
+    },
+    {
+      "path": "server19_extra_story.py",
+      "size": 5204,
+      "sha256": "f577ccb55b7cee35dd37d002d2ffc087bef82a731327d4b00382dee01ef2a5ac"
+    },
+    {
+      "path": "server19_fastcopy.py",
+      "size": 653,
+      "sha256": "8e48bfa58719f32c77a615a28e63fb420d7642201b0d9ab5c4e092bd535053b6"
+    },
+    {
+      "path": "server19_friends.py",
+      "size": 3527,
+      "sha256": "cf322b787186cbbfdc39a243d35fde985ddc0ca58271ea682ad1b8de30757a13"
+    },
+    {
+      "path": "server19_gacha.py",
+      "size": 38104,
+      "sha256": "6fe5b4d89e2c9c3890d0af4984b2a152750ac8e2f22116a6a4352f5a5a757894"
+    },
+    {
+      "path": "server19_gacha_cache.py",
+      "size": 2711,
+      "sha256": "e5063f96010e078964e2547d89a51ff5ec2afb60d709dad6292a13648201f96a"
+    },
+    {
+      "path": "server19_gacha_policy.json",
+      "size": 434,
+      "sha256": "ac0b594987c9e6e70ea2baf84979b852e487afec7ebf8f4e162b68adc87d894d"
+    },
+    {
+      "path": "server19_gacha_policy.py",
+      "size": 12731,
+      "sha256": "b4fb884e1c6fa3f782709035242dd9185cdbf1191825e8b79b24590d5decd51a"
+    },
+    {
+      "path": "server19_galtouch.py",
+      "size": 1758,
+      "sha256": "c15f21c02a38a1352a4bfa631bde41cb5813a460eeb2b79eb55b28e731329ad5"
+    },
+    {
+      "path": "server19_http.py",
+      "size": 4331,
+      "sha256": "43fc21af852fd39bf891621e45b34ca043ffe253f61147846d1c8216a1e51c42"
+    },
+    {
+      "path": "server19_initialization.py",
+      "size": 13968,
+      "sha256": "76d54bf1bc64f8ff9ab86b3c3b63e3d273e3b5b0cf57e4436b16ad09e7689840"
+    },
+    {
+      "path": "server19_missions.py",
+      "size": 24787,
+      "sha256": "f8d14f02f07d0b86aeda67abb7d42d9f459972e250d26ce58d0d72b4fa7f9662"
+    },
+    {
+      "path": "server19_newbie.py",
+      "size": 7483,
+      "sha256": "5f70af91d98a2da94187c62eac3331ca8c154a5be7a64124ba876f28671aa132"
+    },
+    {
+      "path": "server19_openworld.py",
+      "size": 19095,
+      "sha256": "221e410816a2f65cea547582c6d70ae80ef987d3491e429ad2639623c4933b53"
+    },
+    {
+      "path": "server19_player_progression.py",
+      "size": 3763,
+      "sha256": "0a9f09bb45ae32f6d9c1dba3715fb60d2b50b87997c49b01127e954ea7333485"
+    },
+    {
+      "path": "server19_portable.py",
+      "size": 5199,
+      "sha256": "323af1327505e8800f0e5c4e24a2fb0f4e22bbdb2412a469d68c5d3c78fea0d5"
+    },
+    {
+      "path": "server19_profile.py",
+      "size": 5422,
+      "sha256": "60e9913a60830a9af335333ce39cfe631801a5a065dfb2e753f7a76dab49f3b1"
+    },
+    {
+      "path": "server19_progression.py",
+      "size": 6403,
+      "sha256": "6cd7981db706dfb08d17f17fa3e1cd2d5e58219bca581d86253ea6f69c3fc7ae"
+    },
+    {
+      "path": "server19_protocol.py",
+      "size": 9560,
+      "sha256": "145b3d59468df29ba8fc51822f6566db5aec5cb415fc13d600dae30bde194a70"
+    },
+    {
+      "path": "server19_protocol_schema.json",
+      "size": 809567,
+      "sha256": "465341740c565566af64bd1464456d76d0e7fba42c4cf342bd18f8f3ef58845c"
+    },
+    {
+      "path": "server19_recharge.py",
+      "size": 3362,
+      "sha256": "f6daa1e8518818609d8affe7b36b994fff155c5e6155b5a96ddd52110167e5ec"
+    },
+    {
+      "path": "server19_recharge_welfare.py",
+      "size": 4801,
+      "sha256": "2cce0eafa6498a1458de95088b80a71bbb0ef4baa66d152d12b2cfd68838e3bc"
+    },
+    {
+      "path": "server19_repeat_drop_policy.json",
+      "size": 264,
+      "sha256": "540203c59865a42526799e4860f08d79a2cb9e3d3dbf42882bef9ed08e4a27cd"
+    },
+    {
+      "path": "server19_repeat_drops.py",
+      "size": 6930,
+      "sha256": "442ffb9e78cfe43b0881a7fca731105a375bc5b14507ea72a759d4f61deba1a6"
+    },
+    {
+      "path": "server19_request_cost.py",
+      "size": 2713,
+      "sha256": "1fdd81b080fb0ac2899cf82b7be5cccfa22e3a0e978578e6ab7f92699d0180ee"
+    },
+    {
+      "path": "server19_sakura_areas.py",
+      "size": 1742,
+      "sha256": "0f25566a09774559ca4f6b3fbc0e2261c25f17a5de1f973198ff51314d883278"
+    },
+    {
+      "path": "server19_sakura_servant.py",
+      "size": 1684,
+      "sha256": "ef3ec8ad6f9b224591ab225a558a0c44e4121b4f3abe2dcaea93f6ceddbb11f3"
+    },
+    {
+      "path": "server19_shop.py",
+      "size": 14621,
+      "sha256": "751e1e4fe72124b3aff438d073a0bf28dd2507f39768b6731eb6a912fc9aab89"
+    },
+    {
+      "path": "server19_shop_config.json",
+      "size": 5476,
+      "sha256": "ce620084ffc7098445141a9f5bb1b5ffcd587829586da20a33aea345b4f94261"
+    },
+    {
+      "path": "server19_signin.py",
+      "size": 4961,
+      "sha256": "0e922a8c2b9f099afcefd4090507f6422f39437b13116656b2364ddb847e2efc"
+    },
+    {
+      "path": "server19_stage.py",
+      "size": 50790,
+      "sha256": "5528fcab716eb25ba5579fc0bb01800381a884ab1fd895953a4ca1247be23028"
+    },
+    {
+      "path": "server19_stage_display.py",
+      "size": 5148,
+      "sha256": "0f3050c67a2c955bdac31e118bea48e1e63230d45ba8c1bd505927d8273bdb91"
+    },
+    {
+      "path": "server19_stage_rewards.py",
+      "size": 13298,
+      "sha256": "6110cd3cf7062f9affab77b4ced724fab39db7662b7deeaa441368d5616b0006"
+    },
+    {
+      "path": "server19_story_act_rewards.json",
+      "size": 15407,
+      "sha256": "5d1578cc79c6c747e7144eae004d4c00bdb1082eede77f773b9adec3f2193d6c"
+    },
+    {
+      "path": "server19_story_all_server.py",
+      "size": 4418,
+      "sha256": "684eca731dd5c240f65c7d4037e2e6d0f53c67f673eaf6f331fd44ddc0364ba5"
+    },
+    {
+      "path": "server19_story_mission_extension.py",
+      "size": 3365,
+      "sha256": "2051e7176350e0c4adc3ba4ed5a17e89f68a29644fb6fbcc03d2a9ac16908b82"
+    },
+    {
+      "path": "server19_story_trial_policy.py",
+      "size": 3457,
+      "sha256": "de401e0ee290c9e4f9ca40ce38262543706d3362f9c4126902fd3782b21f9a63"
+    },
+    {
+      "path": "server19_table_cache.py",
+      "size": 3679,
+      "sha256": "7c8f8abbab2bc8b7dbe2e2724f891d6ea6f242e27292d079e5ff1ef16a4c3757"
+    }
+  ],
+  "contains_save": false,
+  "source_mode": "original-inputs"
+}
